@@ -23,9 +23,17 @@ const FONT_IMPORT = `@import url('https://fonts.googleapis.com/css2?family=Fraun
 const CATEGORIES = ["Nature", "Food", "Culture", "Crafts", "Festivals", "Community"];
 
 const DESTINATIONS = [
-  // Jharkhand
   { id: "d1", name: "Dassam Falls", district: "Ranchi", state: "Jharkhand", tags: ["Nature"], img: "waterfall-jharkhand-1", blurb: "A 44-ft cascade over layered granite, ringed by sal forest.", rating: 4.6, duration: "Half day", budget: "Budget" },
+  { id: "d11", name: "Amber Fort & Jaipur Bazaars", district: "Jaipur", state: "Rajasthan", tags: ["Culture", "Crafts"], img: "jaipur-amber-fort", blurb: "A hilltop Rajput fort above a pink city of block-print bazaars.", rating: 4.7, duration: "1 day", budget: "Moderate" },
+  { id: "d13", name: "Alleppey Backwaters", district: "Alappuzha", state: "Kerala", tags: ["Nature", "Community"], img: "kerala-backwaters-houseboat", blurb: "Palm-fringed canals threaded by houseboats and coir villages.", rating: 4.8, duration: "1 day", budget: "Moderate" },
+  { id: "d15", name: "McLeod Ganj Monastery Trail", district: "Kangra", state: "Himachal Pradesh", tags: ["Culture", "Nature"], img: "mcleodganj-monastery", blurb: "Tibetan monasteries, prayer flags and pine-ridge cafés above Dharamshala.", rating: 4.6, duration: "1 day", budget: "Budget" },
+  { id: "d17", name: "Madurai Meenakshi Temple Quarter", district: "Madurai", state: "Tamil Nadu", tags: ["Culture"], img: "madurai-temple-quarter", blurb: "A 2,500-year-old temple town with towering painted gopurams.", rating: 4.7, duration: "1 day", budget: "Budget" },
+  { id: "d19", name: "Cherrapunji Living Root Bridges", district: "East Khasi Hills", state: "Meghalaya", tags: ["Nature", "Community"], img: "meghalaya-root-bridge", blurb: "Centuries-old bridges grown from rubber-fig roots by Khasi villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
   { id: "d2", name: "Hundru Falls", district: "Ranchi", state: "Jharkhand", tags: ["Nature"], img: "waterfall-jharkhand-2", blurb: "Jharkhand's tallest falls, dropping 322 ft into a forest gorge.", rating: 4.7, duration: "Half day", budget: "Budget" },
+  { id: "d12", name: "Pushkar Lake & Dunes", district: "Pushkar", state: "Rajasthan", tags: ["Culture", "Festivals"], img: "pushkar-lake-camel", blurb: "A holy lake town ringed by desert dunes and camel fairs.", rating: 4.6, duration: "1 day", budget: "Budget" },
+  { id: "d14", name: "Munnar Tea Hills", district: "Idukki", state: "Kerala", tags: ["Nature"], img: "munnar-tea-plantation", blurb: "Rolling tea estates and mist-wrapped Western Ghats ridgelines.", rating: 4.7, duration: "2+ days", budget: "Moderate" },
+  { id: "d16", name: "Spiti Valley High Desert", district: "Lahaul and Spiti", state: "Himachal Pradesh", tags: ["Nature"], img: "spiti-valley-desert", blurb: "A cold-desert valley of ancient monasteries above 12,000 ft.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
+  { id: "d18", name: "Ooty Nilgiri Hills", district: "Nilgiris", state: "Tamil Nadu", tags: ["Nature"], img: "ooty-nilgiri-hills", blurb: "Colonial hill-station gardens and blue-mountain tea country.", rating: 4.5, duration: "2+ days", budget: "Moderate" },
   { id: "d3", name: "Betla National Park", district: "Latehar", state: "Jharkhand", tags: ["Nature", "Community"], img: "forest-tiger-reserve", blurb: "Tiger reserve trails run by community forest guides.", rating: 4.5, duration: "1 day", budget: "Moderate" },
   { id: "d4", name: "Netarhat", district: "Latehar", state: "Jharkhand", tags: ["Nature"], img: "hill-station-sunrise", blurb: "The 'Queen of Chotanagpur' — pine ridges and sunrise points.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
   { id: "d5", name: "Deoghar", district: "Deoghar", state: "Jharkhand", tags: ["Culture", "Festivals"], img: "temple-town-india", blurb: "A pilgrim town with centuries-old temple rituals and street food.", rating: 4.4, duration: "1 day", budget: "Budget" },
@@ -34,20 +42,16 @@ const DESTINATIONS = [
   { id: "d8", name: "Patratu Valley", district: "Ramgarh", state: "Jharkhand", tags: ["Nature"], img: "valley-winding-road", blurb: "A hairpin valley road looped around a reservoir.", rating: 4.6, duration: "Half day", budget: "Budget" },
   { id: "d9", name: "Panchghagh Falls", district: "Khunti", state: "Jharkhand", tags: ["Nature", "Community"], img: "five-stream-waterfall", blurb: "A five-stream cascade beside a Munda village few tourists find.", rating: 4.7, emerging: true, duration: "Half day", budget: "Budget" },
   { id: "d10", name: "Itkhori", district: "Chatra", state: "Jharkhand", tags: ["Culture", "Festivals"], img: "ancient-buddhist-jain-site", blurb: "A quiet Buddhist–Jain–Hindu confluence site with centuries-old carvings.", rating: 4.5, emerging: true, duration: "1 day", budget: "Budget" },
-  // Rajasthan
-  { id: "d11", name: "Amber Fort & Jaipur Bazaars", district: "Jaipur", state: "Rajasthan", tags: ["Culture", "Crafts"], img: "jaipur-amber-fort", blurb: "A hilltop Rajput fort above a pink city of block-print bazaars.", rating: 4.7, duration: "1 day", budget: "Moderate" },
-  { id: "d12", name: "Pushkar Lake & Dunes", district: "Pushkar", state: "Rajasthan", tags: ["Culture", "Festivals"], img: "pushkar-lake-camel", blurb: "A holy lake town ringed by desert dunes and camel fairs.", rating: 4.6, duration: "1 day", budget: "Budget" },
-  // Kerala
-  { id: "d13", name: "Alleppey Backwaters", district: "Alappuzha", state: "Kerala", tags: ["Nature", "Community"], img: "kerala-backwaters-houseboat", blurb: "Palm-fringed canals threaded by houseboats and coir villages.", rating: 4.8, duration: "1 day", budget: "Moderate" },
-  { id: "d14", name: "Munnar Tea Hills", district: "Idukki", state: "Kerala", tags: ["Nature"], img: "munnar-tea-plantation", blurb: "Rolling tea estates and mist-wrapped Western Ghats ridgelines.", rating: 4.7, duration: "2+ days", budget: "Moderate" },
-  // Himachal Pradesh
-  { id: "d15", name: "McLeod Ganj Monastery Trail", district: "Kangra", state: "Himachal Pradesh", tags: ["Culture", "Nature"], img: "mcleodganj-monastery", blurb: "Tibetan monasteries, prayer flags and pine-ridge cafés above Dharamshala.", rating: 4.6, duration: "1 day", budget: "Budget" },
-  { id: "d16", name: "Spiti Valley High Desert", district: "Lahaul and Spiti", state: "Himachal Pradesh", tags: ["Nature"], img: "spiti-valley-desert", blurb: "A cold-desert valley of ancient monasteries above 12,000 ft.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
-  // Tamil Nadu
-  { id: "d17", name: "Madurai Meenakshi Temple Quarter", district: "Madurai", state: "Tamil Nadu", tags: ["Culture"], img: "madurai-temple-quarter", blurb: "A 2,500-year-old temple town with towering painted gopurams.", rating: 4.7, duration: "1 day", budget: "Budget" },
-  { id: "d18", name: "Ooty Nilgiri Hills", district: "Nilgiris", state: "Tamil Nadu", tags: ["Nature"], img: "ooty-nilgiri-hills", blurb: "Colonial hill-station gardens and blue-mountain tea country.", rating: 4.5, duration: "2+ days", budget: "Moderate" },
-  // Meghalaya
-  { id: "d19", name: "Cherrapunji Living Root Bridges", district: "East Khasi Hills", state: "Meghalaya", tags: ["Nature", "Community"], img: "meghalaya-root-bridge", blurb: "Centuries-old bridges grown from rubber-fig roots by Khasi villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
+  { id: "d20", name: "Udaipur City of Lakes", district: "Udaipur", state: "Rajasthan", tags: ["Culture", "Nature"], img: "udaipur-lake-palace", blurb: "Marble palaces float above a chain of lakes ringed by the Aravallis.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
+  { id: "d21", name: "Jaisalmer Golden Fort & Desert", district: "Jaisalmer", state: "Rajasthan", tags: ["Culture", "Nature"], img: "jaisalmer-golden-fort", blurb: "A living sandstone fort rising out of the Thar desert.", rating: 4.7, emerging: true, duration: "2+ days", budget: "Premium" },
+  { id: "d22", name: "Kochi Fort & Spice Markets", district: "Ernakulam", state: "Kerala", tags: ["Culture", "Food"], img: "kochi-fort-spice-market", blurb: "Chinese fishing nets, spice warehouses and colonial lanes by the harbor.", rating: 4.6, duration: "1 day", budget: "Moderate" },
+  { id: "d23", name: "Wayanad Spice Hills", district: "Wayanad", state: "Kerala", tags: ["Nature", "Community"], img: "wayanad-spice-hills", blurb: "Plantation trails through pepper vines and cardamom groves.", rating: 4.7, emerging: true, duration: "2+ days", budget: "Moderate" },
+  { id: "d24", name: "Manali Solang Valley", district: "Kullu", state: "Himachal Pradesh", tags: ["Nature"], img: "manali-solang-valley", blurb: "A glacial valley ringed by pine slopes and apple orchards.", rating: 4.6, duration: "2+ days", budget: "Moderate" },
+  { id: "d25", name: "Kasol Parvati Valley", district: "Kullu", state: "Himachal Pradesh", tags: ["Nature", "Culture"], img: "kasol-parvati-valley", blurb: "A riverside valley town known for trance cafés and Israeli-Himachali food culture.", rating: 4.5, duration: "1 day", budget: "Budget" },
+  { id: "d26", name: "Kanyakumari Sunrise Point", district: "Kanyakumari", state: "Tamil Nadu", tags: ["Culture", "Nature"], img: "kanyakumari-sunrise", blurb: "The southern tip of India, where three seas meet at sunrise.", rating: 4.6, duration: "1 day", budget: "Budget" },
+  { id: "d27", name: "Mahabalipuram Shore Temples", district: "Chengalpattu", state: "Tamil Nadu", tags: ["Culture", "Crafts"], img: "mahabalipuram-shore-temple", blurb: "7th-century rock-cut temples and a living stone-carving town.", rating: 4.7, duration: "1 day", budget: "Budget" },
+  { id: "d28", name: "Dawki Crystal River", district: "West Jaintia Hills", state: "Meghalaya", tags: ["Nature"], img: "dawki-crystal-river", blurb: "Water so clear that boats appear to float mid-air.", rating: 4.8, emerging: true, duration: "1 day", budget: "Moderate" },
+  { id: "d29", name: "Shillong Hill Town", district: "East Khasi Hills", state: "Meghalaya", tags: ["Culture", "Food"], img: "shillong-hill-town", blurb: "A misty hill capital known for its live-music cafés and street food.", rating: 4.5, duration: "1 day", budget: "Budget" },
 ];
 
 const PERSONAS = [
@@ -91,51 +95,54 @@ function parseIntent(qRaw) {
 }
 
 const HOSTS = [
-  // Jharkhand
   { id: "h1", name: "Sumitra Devi", role: "Home Chef", location: "Khunti, Jharkhand", langs: ["Hindi", "Nagpuri"], experiences: 3, rating: 4.9, verified: true, img: "indian-woman-cooking", bio: "Cooks Munda tribal thali using recipes from her grandmother, foraged greens and mahua." },
+  { id: "h7", name: "Radha Sharma", role: "Home Chef", location: "Jaipur, Rajasthan", langs: ["Hindi", "Rajasthani"], experiences: 3, rating: 4.8, verified: true, img: "rajasthani-woman-cooking", bio: "Cooks dal baati churma over coals in a courtyard kitchen inside the walled city." },
+  { id: "h9", name: "Thomas Varghese", role: "Local Guide", location: "Alappuzha, Kerala", langs: ["Malayalam", "English"], experiences: 3, rating: 4.9, verified: true, img: "kerala-man-boatman", bio: "Poles a family houseboat through backwater villages, stopping at coir workshops and toddy shops." },
+  { id: "h11", name: "Tenzin Dolma", role: "Cultural Performer", location: "McLeod Ganj, Himachal Pradesh", langs: ["Tibetan", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "tibetan-woman-momo", bio: "Teaches Tibetan momo-folding and butter-tea brewing between monastery shifts." },
+  { id: "h13", name: "Meenal Iyer", role: "Home Chef", location: "Madurai, Tamil Nadu", langs: ["Tamil", "English"], experiences: 2, rating: 4.7, verified: true, img: "tamil-woman-cooking", bio: "Grinds fresh Chettinad spice blends and teaches a five-course home-style meal." },
+  { id: "h14", name: "Banriskhem Lyngdoh", role: "Local Guide", location: "Cherrapunji, Meghalaya", langs: ["Khasi", "English"], experiences: 2, rating: 4.9, verified: true, img: "khasi-man-guide", bio: "Leads treks across the living root bridges his village has tended for generations." },
+  { id: "h15", name: "Bhavna Rathi", role: "Local Guide", location: "Udaipur, Rajasthan", langs: ["Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "rajasthani-woman-guide", bio: "Leads heritage walks through Udaipur's lake palaces and old-city havelis." },
+  { id: "h16", name: "Rosamma Thomas", role: "Artisan", location: "Kochi, Kerala", langs: ["Malayalam", "English"], experiences: 2, rating: 4.7, verified: true, img: "kerala-woman-artisan", bio: "Runs a family brass and spice-trade heritage workshop near Kochi's old harbor." },
+  { id: "h17", name: "Dorje Thakur", role: "Local Guide", location: "Manali, Himachal Pradesh", langs: ["Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "himachal-man-guide", bio: "Leads valley treks and orchard walks across Solang and Kasol." },
+  { id: "h18", name: "Kannan Velu", role: "Artisan", location: "Mahabalipuram, Tamil Nadu", langs: ["Tamil", "English"], experiences: 2, rating: 4.7, verified: true, img: "tamil-man-sculptor", bio: "Fourth-generation stone sculptor teaching the craft passed down since the Pallava era." },
+  { id: "h19", name: "Iaibok Kharkongor", role: "Community Host", location: "Shillong, Meghalaya", langs: ["Khasi", "English"], experiences: 2, rating: 4.8, verified: true, img: "khasi-woman-host", bio: "Runs live-music food walks through Shillong's café scene with local musicians." },
   { id: "h2", name: "Birsa Munda Tudu", role: "Local Guide", location: "Saranda, Jharkhand", langs: ["Ho", "Hindi", "English"], experiences: 4, rating: 4.8, verified: true, img: "indian-man-forest-guide", bio: "Third-generation forest tracker leading walks through Saranda's sal groves." },
+  { id: "h8", name: "Devraj Singh Rathore", role: "Local Guide", location: "Pushkar, Rajasthan", langs: ["Hindi", "English"], experiences: 4, rating: 4.7, verified: true, img: "rajasthani-man-camel", bio: "Runs sunset dune camps and camel-fair walks his family has hosted for three generations." },
+  { id: "h10", name: "Ammini Nair", role: "Home Chef", location: "Munnar, Kerala", langs: ["Malayalam", "English"], experiences: 2, rating: 4.8, verified: true, img: "kerala-woman-cooking", bio: "Prepares a full banana-leaf sadya using spices grown on her own tea-hill plot." },
+  { id: "h12", name: "Karma Namgyal", role: "Local Guide", location: "Spiti Valley, Himachal Pradesh", langs: ["Hindi", "English"], experiences: 3, rating: 4.9, verified: true, img: "spiti-man-guide", bio: "High-altitude trekking guide connecting travelers with Spiti's monastery villages." },
   { id: "h3", name: "Lakshmi Oraon", role: "Artisan", location: "Netarhat, Jharkhand", langs: ["Hindi", "Kurukh"], experiences: 2, rating: 4.7, verified: true, img: "indian-woman-weaving", bio: "Weaves Sohrai wall art and bamboo craft, teaches motifs passed down four generations." },
   { id: "h4", name: "Rupesh Mahato", role: "Cultural Performer", location: "Ranchi, Jharkhand", langs: ["Hindi", "Nagpuri", "English"], experiences: 5, rating: 4.9, verified: true, img: "indian-folk-dancer", bio: "Leads a Chhau dance troupe performing mythological repertoire at village functions." },
   { id: "h5", name: "Kajal Kumari", role: "Community Host", location: "Deoghar, Jharkhand", langs: ["Hindi", "Bengali"], experiences: 2, rating: 4.6, verified: true, img: "indian-woman-temple", bio: "Coordinates pilgrim-season homestays and storytelling evenings for her street collective." },
   { id: "h6", name: "Anil Hansda", role: "Local Guide", location: "Betla, Jharkhand", langs: ["Santali", "Hindi"], experiences: 3, rating: 4.7, verified: true, img: "indian-man-nature-guide", bio: "Ex-forest department tracker, now leads dawn safaris and bird walks in Betla." },
-  // Rajasthan
-  { id: "h7", name: "Radha Sharma", role: "Home Chef", location: "Jaipur, Rajasthan", langs: ["Hindi", "Rajasthani"], experiences: 3, rating: 4.8, verified: true, img: "rajasthani-woman-cooking", bio: "Cooks dal baati churma over coals in a courtyard kitchen inside the walled city." },
-  { id: "h8", name: "Devraj Singh Rathore", role: "Local Guide", location: "Pushkar, Rajasthan", langs: ["Hindi", "English"], experiences: 4, rating: 4.7, verified: true, img: "rajasthani-man-camel", bio: "Runs sunset dune camps and camel-fair walks his family has hosted for three generations." },
-  // Kerala
-  { id: "h9", name: "Thomas Varghese", role: "Local Guide", location: "Alappuzha, Kerala", langs: ["Malayalam", "English"], experiences: 3, rating: 4.9, verified: true, img: "kerala-man-boatman", bio: "Poles a family houseboat through backwater villages, stopping at coir workshops and toddy shops." },
-  { id: "h10", name: "Ammini Nair", role: "Home Chef", location: "Munnar, Kerala", langs: ["Malayalam", "English"], experiences: 2, rating: 4.8, verified: true, img: "kerala-woman-cooking", bio: "Prepares a full banana-leaf sadya using spices grown on her own tea-hill plot." },
-  // Himachal Pradesh
-  { id: "h11", name: "Tenzin Dolma", role: "Cultural Performer", location: "McLeod Ganj, Himachal Pradesh", langs: ["Tibetan", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "tibetan-woman-momo", bio: "Teaches Tibetan momo-folding and butter-tea brewing between monastery shifts." },
-  { id: "h12", name: "Karma Namgyal", role: "Local Guide", location: "Spiti Valley, Himachal Pradesh", langs: ["Hindi", "English"], experiences: 3, rating: 4.9, verified: true, img: "spiti-man-guide", bio: "High-altitude trekking guide connecting travelers with Spiti's monastery villages." },
-  // Tamil Nadu
-  { id: "h13", name: "Meenal Iyer", role: "Home Chef", location: "Madurai, Tamil Nadu", langs: ["Tamil", "English"], experiences: 2, rating: 4.7, verified: true, img: "tamil-woman-cooking", bio: "Grinds fresh Chettinad spice blends and teaches a five-course home-style meal." },
-  // Meghalaya
-  { id: "h14", name: "Banriskhem Lyngdoh", role: "Local Guide", location: "Cherrapunji, Meghalaya", langs: ["Khasi", "English"], experiences: 2, rating: 4.9, verified: true, img: "khasi-man-guide", bio: "Leads treks across the living root bridges his village has tended for generations." },
 ];
 
 const EXPERIENCES = [
-  // Jharkhand
   { id: "e1", title: "Munda Tribal Thali & Foraging Walk", category: "Food", host: "h1", location: "Khunti, Jharkhand", duration: "3 hrs", price: 900, rating: 4.9, img: "tribal-food-thali", desc: "Forage seasonal greens with Sumitra, then cook and share a Munda thali in her courtyard kitchen." },
+  { id: "e9", title: "Dal Baati Churma Home Kitchen", category: "Food", host: "h7", location: "Jaipur, Rajasthan", duration: "2 hrs", price: 700, rating: 4.8, img: "dal-baati-churma", desc: "Bake baati over coals and crush churma the way Radha's family has for generations." },
+  { id: "e11", title: "Kerala Sadya Home Kitchen", category: "Food", host: "h10", location: "Munnar, Kerala", duration: "2.5 hrs", price: 850, rating: 4.8, img: "kerala-sadya-banana-leaf", desc: "Cook a full banana-leaf sadya with spices grown on Ammini's own tea-hill plot." },
+  { id: "e13", title: "Tibetan Momo & Butter Tea Kitchen", category: "Food", host: "h11", location: "McLeod Ganj, Himachal Pradesh", duration: "2 hrs", price: 600, rating: 4.8, img: "tibetan-momo-kitchen", desc: "Fold momos and churn butter tea with Tenzin between monastery bells." },
+  { id: "e15", title: "Chettinad Spice Kitchen", category: "Food", host: "h13", location: "Madurai, Tamil Nadu", duration: "2 hrs", price: 650, rating: 4.7, img: "chettinad-spice-kitchen", desc: "Grind a fresh Chettinad masala and cook a five-course meal from scratch." },
+  { id: "e16", title: "Living Root Bridge Trek & Khasi Village Stay", category: "Nature", host: "h14", location: "Cherrapunji, Meghalaya", duration: "6 hrs", price: 1300, rating: 4.9, img: "root-bridge-trek", desc: "Cross centuries-old root bridges and share a meal in a Khasi village home." },
   { id: "e2", title: "Chhau Mask & Dance Evening", category: "Culture", host: "h4", location: "Ranchi, Jharkhand", duration: "2 hrs", price: 600, rating: 4.8, img: "chhau-dance-mask", desc: "Watch a masked Chhau performance and try on a hand-painted mask backstage." },
+  { id: "e10", title: "Sunset Dune Camp & Camel Walk", category: "Nature", host: "h8", location: "Pushkar, Rajasthan", duration: "3 hrs", price: 1000, rating: 4.7, img: "pushkar-camel-sunset", desc: "Ride out to the dunes for sunset chai and desert folk songs around a fire." },
+  { id: "e12", title: "Backwater Canoe & Coir Village Walk", category: "Nature", host: "h9", location: "Alappuzha, Kerala", duration: "3 hrs", price: 950, rating: 4.9, img: "kerala-canoe-backwater", desc: "Pole a canoe through quiet canals and stop at a family-run coir workshop." },
+  { id: "e14", title: "Spiti Monastery & Village Trek", category: "Nature", host: "h12", location: "Spiti Valley, Himachal Pradesh", duration: "5 hrs", price: 1400, rating: 4.9, img: "spiti-monastery-trek", desc: "Walk between cliffside monasteries and mud-brick villages above 12,000 ft." },
   { id: "e3", title: "Sohrai Wall Art Workshop", category: "Crafts", host: "h3", location: "Netarhat, Jharkhand", duration: "2.5 hrs", price: 750, rating: 4.7, img: "sohrai-wall-art", desc: "Learn natural-pigment Sohrai motifs on paper panels to take home." },
   { id: "e4", title: "Saranda Sal Forest Trek", category: "Nature", host: "h2", location: "West Singhbhum, Jharkhand", duration: "4 hrs", price: 1100, rating: 4.9, img: "sal-forest-trek", desc: "A guided walk through Asia's largest sal forest with a Ho tracker." },
   { id: "e5", title: "Village Storytelling by Firelight", category: "Culture", host: "h5", location: "Deoghar, Jharkhand", duration: "1.5 hrs", price: 400, rating: 4.6, img: "campfire-storytelling", desc: "Oral legends of the region told over a wood fire, with tea and snacks." },
   { id: "e6", title: "Betla Dawn Nature Walk", category: "Nature", host: "h6", location: "Latehar, Jharkhand", duration: "3 hrs", price: 800, rating: 4.7, img: "dawn-forest-walk", desc: "An early trail walk tracking deer, peafowl and forest birdsong with a former ranger." },
   { id: "e7", title: "Home-style Litti Chokha Kitchen", category: "Food", host: "h1", location: "Khunti, Jharkhand", duration: "2 hrs", price: 550, rating: 4.8, img: "litti-chokha", desc: "Roast litti over coals and mash chokha the way it's done at home, not at a stall." },
   { id: "e8", title: "Bamboo Craft & Basket Weaving", category: "Crafts", host: "h3", location: "Netarhat, Jharkhand", duration: "3 hrs", price: 700, rating: 4.6, img: "bamboo-basket-weaving", desc: "Split, soak and weave bamboo strips into a small basket under Lakshmi's guidance." },
-  // Rajasthan
-  { id: "e9", title: "Dal Baati Churma Home Kitchen", category: "Food", host: "h7", location: "Jaipur, Rajasthan", duration: "2 hrs", price: 700, rating: 4.8, img: "dal-baati-churma", desc: "Bake baati over coals and crush churma the way Radha's family has for generations." },
-  { id: "e10", title: "Sunset Dune Camp & Camel Walk", category: "Nature", host: "h8", location: "Pushkar, Rajasthan", duration: "3 hrs", price: 1000, rating: 4.7, img: "pushkar-camel-sunset", desc: "Ride out to the dunes for sunset chai and desert folk songs around a fire." },
-  // Kerala
-  { id: "e11", title: "Kerala Sadya Home Kitchen", category: "Food", host: "h10", location: "Munnar, Kerala", duration: "2.5 hrs", price: 850, rating: 4.8, img: "kerala-sadya-banana-leaf", desc: "Cook a full banana-leaf sadya with spices grown on Ammini's own tea-hill plot." },
-  { id: "e12", title: "Backwater Canoe & Coir Village Walk", category: "Nature", host: "h9", location: "Alappuzha, Kerala", duration: "3 hrs", price: 950, rating: 4.9, img: "kerala-canoe-backwater", desc: "Pole a canoe through quiet canals and stop at a family-run coir workshop." },
-  // Himachal Pradesh
-  { id: "e13", title: "Tibetan Momo & Butter Tea Kitchen", category: "Food", host: "h11", location: "McLeod Ganj, Himachal Pradesh", duration: "2 hrs", price: 600, rating: 4.8, img: "tibetan-momo-kitchen", desc: "Fold momos and churn butter tea with Tenzin between monastery bells." },
-  { id: "e14", title: "Spiti Monastery & Village Trek", category: "Nature", host: "h12", location: "Spiti Valley, Himachal Pradesh", duration: "5 hrs", price: 1400, rating: 4.9, img: "spiti-monastery-trek", desc: "Walk between cliffside monasteries and mud-brick villages above 12,000 ft." },
-  // Tamil Nadu
-  { id: "e15", title: "Chettinad Spice Kitchen", category: "Food", host: "h13", location: "Madurai, Tamil Nadu", duration: "2 hrs", price: 650, rating: 4.7, img: "chettinad-spice-kitchen", desc: "Grind a fresh Chettinad masala and cook a five-course meal from scratch." },
-  // Meghalaya
-  { id: "e16", title: "Living Root Bridge Trek & Khasi Village Stay", category: "Nature", host: "h14", location: "Cherrapunji, Meghalaya", duration: "6 hrs", price: 1300, rating: 4.9, img: "root-bridge-trek", desc: "Cross centuries-old root bridges and share a meal in a Khasi village home." },
+  { id: "e17", title: "Udaipur Lake Palace Heritage Walk", category: "Culture", host: "h15", location: "Udaipur, Rajasthan", duration: "3 hrs", price: 850, rating: 4.8, img: "udaipur-heritage-walk", desc: "Wind through marble courtyards and lakeside havelis with a city-born guide." },
+  { id: "e18", title: "Jaisalmer Desert Camel Safari", category: "Nature", host: "h8", location: "Jaisalmer, Rajasthan", duration: "4 hrs", price: 1200, rating: 4.7, img: "jaisalmer-camel-safari", desc: "Ride into the Thar dunes for sunset, folk music and a desert-camp dinner." },
+  { id: "e19", title: "Kochi Spice Market & Brass Craft Walk", category: "Crafts", host: "h16", location: "Kochi, Kerala", duration: "2.5 hrs", price: 700, rating: 4.7, img: "kochi-brass-craft", desc: "Trace the old spice trade through warehouse lanes to a family brass workshop." },
+  { id: "e20", title: "Wayanad Spice Plantation Trek", category: "Nature", host: "h9", location: "Wayanad, Kerala", duration: "3 hrs", price: 900, rating: 4.8, img: "wayanad-spice-trek", desc: "Walk pepper and cardamom terraces with a plantation-born guide." },
+  { id: "e21", title: "Manali Valley Orchard Walk", category: "Nature", host: "h17", location: "Manali, Himachal Pradesh", duration: "3 hrs", price: 800, rating: 4.7, img: "manali-orchard-walk", desc: "A gentle trail through apple orchards below the Solang ridgeline." },
+  { id: "e22", title: "Kasol Riverside Music Evening", category: "Culture", host: "h11", location: "Kasol, Himachal Pradesh", duration: "2 hrs", price: 550, rating: 4.6, img: "kasol-riverside-music", desc: "An acoustic evening by the Parvati river with local and traveling musicians." },
+  { id: "e23", title: "Mahabalipuram Stone Carving Workshop", category: "Crafts", host: "h18", location: "Mahabalipuram, Tamil Nadu", duration: "2.5 hrs", price: 650, rating: 4.8, img: "mahabalipuram-stone-carving", desc: "Chisel a small granite relief under a fourth-generation sculptor's guidance." },
+  { id: "e24", title: "Kanyakumari Sunrise Fishing Village Walk", category: "Nature", host: "h13", location: "Kanyakumari, Tamil Nadu", duration: "2 hrs", price: 500, rating: 4.6, img: "kanyakumari-fishing-village", desc: "Watch three seas meet at sunrise, then walk a working fishing harbor." },
+  { id: "e25", title: "Dawki Crystal River Boat Ride", category: "Nature", host: "h19", location: "Dawki, Meghalaya", duration: "2 hrs", price: 750, rating: 4.9, img: "dawki-boat-ride", desc: "Glide over water so clear the boat appears to float mid-air." },
+  { id: "e26", title: "Shillong Live Music & Local Food Walk", category: "Food", host: "h19", location: "Shillong, Meghalaya", duration: "2.5 hrs", price: 600, rating: 4.7, img: "shillong-music-food-walk", desc: "Café-hop through Shillong's live-music scene with local street food stops." },
 ];
 
 const EVENTS = [
@@ -145,6 +152,20 @@ const EVENTS = [
     includes: ["Traditional ceremony", "Local food", "Music", "Cultural storytelling"],
     flags: ["Host-controlled", "Consent-based", "Verified"], type: "Wedding", privacy: "Private",
     desc: "A community wedding welcoming a small number of respectful visitors, with the family's consent and clear participation rules.",
+  },
+  {
+    id: "ev4", title: "Pushkar Camel Fair Camp Night", host: "h8", location: "Pushkar, Rajasthan",
+    date: "18 Nov 2026", img: "pushkar-fair-night",
+    includes: ["Camel trading grounds", "Desert folk music", "Bonfire dinner"],
+    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
+    desc: "A night camped at the edge of India's largest camel fair, with folk musicians around the fire.",
+  },
+  {
+    id: "ev5", title: "Onam Sadya Community Feast", host: "h10", location: "Munnar, Kerala",
+    date: "15 Sep 2026", img: "onam-sadya-feast",
+    includes: ["Pookalam flower rangoli", "26-dish banana-leaf sadya", "Boat race stories"],
+    flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted",
+    desc: "Kerala's harvest festival feast, shared on a banana leaf with a tea-hill host family.",
   },
   {
     id: "ev2", title: "Sarhul Spring Festival", host: "h4", location: "Ranchi, Jharkhand",
@@ -161,18 +182,18 @@ const EVENTS = [
     desc: "An evening harvest ritual with drumming and dance around the Karam tree, hosted by the village council.",
   },
   {
-    id: "ev4", title: "Pushkar Camel Fair Camp Night", host: "h8", location: "Pushkar, Rajasthan",
-    date: "18 Nov 2026", img: "pushkar-fair-night",
-    includes: ["Camel trading grounds", "Desert folk music", "Bonfire dinner"],
-    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
-    desc: "A night camped at the edge of India's largest camel fair, with folk musicians around the fire.",
+    id: "ev6", title: "Losar Monastery New Year", host: "h11", location: "McLeod Ganj, Himachal Pradesh",
+    date: "18 Feb 2027", img: "losar-monastery-festival",
+    includes: ["Monastery prayer ceremony", "Masked cham dance", "Butter-sculpture display"],
+    flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted",
+    desc: "The Tibetan new year, marked with monastery rituals and a masked cham dance welcomed to a small group of respectful visitors.",
   },
   {
-    id: "ev5", title: "Onam Sadya Community Feast", host: "h10", location: "Munnar, Kerala",
-    date: "15 Sep 2026", img: "onam-sadya-feast",
-    includes: ["Pookalam flower rangoli", "26-dish banana-leaf sadya", "Boat race stories"],
-    flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted",
-    desc: "Kerala's harvest festival feast, shared on a banana leaf with a tea-hill host family.",
+    id: "ev7", title: "Mahabalipuram Dance & Sculpture Festival", host: "h18", location: "Mahabalipuram, Tamil Nadu",
+    date: "5 Jan 2027", img: "mahabalipuram-dance-festival",
+    includes: ["Classical dance performances", "Open-air stone carving demos", "Shore temple lighting"],
+    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
+    desc: "An open-air classical dance festival staged against the 7th-century shore temples.",
   },
 ];
 
@@ -188,25 +209,35 @@ const DURATION_OPTS = ["1 day", "2 days", "3 days", "5 days", "7+ days"];
 const BUDGET_OPTS = ["Budget", "Moderate", "Premium"];
 const GROUP_OPTS = ["Solo", "Couple", "Family", "Friends"];
 
+// Placeholder photo (used only until a real photo is dropped in — see localImg).
 function img(seed, w = 800, h = 600) {
   return `https://picsum.photos/seed/${encodeURIComponent(seed)}/${w}/${h}`;
+}
+// Real photos live in /public/images/<seed>.jpg — drop a file in with the
+// exact seed name and it's used automatically; nothing else to configure.
+function localImg(seed) {
+  return `/images/${seed}.jpg`;
 }
 function hostById(id) { return HOSTS.find((h) => h.id === id); }
 function fmtINR(n) { return `₹${n.toLocaleString("en-IN")}`; }
 
-/* Progressive image: shows a shimmering skeleton until the frame decodes,
-   then cross-fades in. Keeps card layout stable (no reflow) and removes the
-   "flash of broken/empty box" that plain <img> tags leave on slow networks. */
+/* Progressive image: tries the real photo at /public/images/<seed>.jpg first;
+   if it's missing (404), falls back to a placeholder automatically — so the
+   app never breaks while photos are being sourced. Shows a shimmering
+   skeleton until the frame decodes, then cross-fades in. */
 function Img({ seed, w = 800, h = 600, alt = "", className = "" }) {
   const [loaded, setLoaded] = useState(false);
+  const [src, setSrc] = useState(() => localImg(seed));
+  useEffect(() => { setSrc(localImg(seed)); setLoaded(false); }, [seed]);
   return (
     <>
       {!loaded && <div className="absolute inset-0 animate-[shimmer_1.6s_ease-in-out_infinite] bg-[linear-gradient(100deg,rgba(36,31,26,0.06)_30%,rgba(36,31,26,0.12)_50%,rgba(36,31,26,0.06)_70%)] bg-[length:200%_100%]" />}
       <img
-        src={img(seed, w, h)}
+        src={src}
         alt={alt}
         loading="lazy"
         onLoad={() => setLoaded(true)}
+        onError={() => { if (src !== img(seed, w, h)) setSrc(img(seed, w, h)); }}
         className={`${className} transition-opacity duration-500 ${loaded ? "opacity-100" : "opacity-0"}`}
       />
     </>
@@ -491,7 +522,7 @@ function MapPlaceholder({ height = "h-56", points, onSelect }) {
       )}
       {active && (
         <div className="absolute bottom-3 left-3 right-3 flex items-center gap-3 rounded-2xl bg-white p-3 shadow-xl sm:left-3 sm:right-auto sm:w-64">
-          <img src={img(active.img, 100, 100)} className="h-12 w-12 rounded-xl object-cover" alt={active.name} />
+          <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-xl"><Img seed={active.img} w={100} h={100} className="h-full w-full object-cover" alt={active.name} /></div>
           <div className="min-w-0 flex-1">
             <p className="truncate text-[13px] font-semibold text-[#241F1A]">{active.name}</p>
             <p className="text-[11px] text-[#C1633D]">{active.tags?.[0] || "Destination"}</p>
@@ -1100,7 +1131,7 @@ function ExperienceDetail({ e, saved, onToggleSave, onBack, onRequest, kind = "e
             <>
               <h3 className="mt-6 font-[Fraunces] text-[18px] font-semibold text-[#241F1A]">Meet your host</h3>
               <div className="mt-2 flex items-center gap-3 rounded-2xl bg-white p-4">
-                <img src={img(h.img, 120, 120)} className="h-14 w-14 rounded-full object-cover" alt={h.name} />
+                <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full"><Img seed={h.img} w={120} h={120} className="h-full w-full object-cover" alt={h.name} /></div>
                 <div className="flex-1">
                   <p className="font-semibold text-[#241F1A]">{h.name} <VerifiedBadge /></p>
                   <p className="text-[12.5px] text-[#241F1A]/55">{h.role} · Speaks {h.langs.join(", ")}</p>
@@ -1292,7 +1323,7 @@ function EventDetail({ ev, onBack, onRequest }) {
         <div className="sm:col-span-1">
           <div className="sticky top-24 rounded-2xl bg-white p-5 shadow-sm">
             <div className="flex items-center gap-3">
-              <img src={img(h.img, 100, 100)} className="h-12 w-12 rounded-full object-cover" alt={h.name} />
+              <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full"><Img seed={h.img} w={100} h={100} className="h-full w-full object-cover" alt={h.name} /></div>
               <div><p className="font-semibold text-[#241F1A]">{h.name}</p><p className="text-[12px] text-[#241F1A]/55">{h.role}</p></div>
             </div>
             <button onClick={onRequest} className="mt-5 w-full rounded-full bg-[#C1633D] py-2.5 text-[14px] font-semibold text-white hover:bg-[#a8532f] transition active:scale-[0.97]">Request Invitation</button>
@@ -1334,7 +1365,7 @@ function HostDetail({ h, onBack }) {
     <div className="mx-auto max-w-4xl px-4 py-6 sm:px-6">
       <button onClick={onBack} className="mb-4 flex items-center gap-1 text-[13.5px] font-medium text-[#241F1A]/60 hover:text-[#241F1A]"><ChevronLeft size={16} /> Back</button>
       <div className="flex flex-col items-center gap-3 rounded-3xl bg-white p-8 text-center shadow-sm">
-        <img src={img(h.img, 200, 200)} className="h-24 w-24 rounded-full object-cover" alt={h.name} />
+        <div className="relative mx-auto h-24 w-24 overflow-hidden rounded-full"><Img seed={h.img} w={200} h={200} className="h-full w-full object-cover" alt={h.name} /></div>
         <h1 className="font-[Fraunces] text-[24px] font-semibold text-[#241F1A]">{h.name}</h1>
         <p className="text-[13.5px] text-[#C1633D]">{h.role} · {h.location}</p>
         <div className="flex items-center gap-3"><Rating value={h.rating} /><VerifiedBadge /></div>
@@ -1345,7 +1376,7 @@ function HostDetail({ h, onBack }) {
       <div className="mt-3 grid grid-cols-1 gap-5 sm:grid-cols-2">
         {exps.map((e) => (
           <div key={e.id} className="flex items-center gap-3 rounded-2xl bg-white p-3 shadow-sm">
-            <img src={img(e.img, 140, 140)} className="h-16 w-16 rounded-xl object-cover" alt={e.title} />
+            <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl"><Img seed={e.img} w={140} h={140} className="h-full w-full object-cover" alt={e.title} /></div>
             <div className="flex-1">
               <p className="text-[13.5px] font-semibold text-[#241F1A]">{e.title}</p>
               <p className="text-[12px] text-[#241F1A]/55">{fmtINR(e.price)} · {e.duration}</p>
@@ -1690,7 +1721,7 @@ function HostDashboard({ requests, setRequests, toast }) {
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {EXPERIENCES.filter((e) => e.host === "h1" || e.host === "h3").map((e) => (
             <div key={e.id} className="flex items-center gap-3 rounded-2xl bg-white p-3 shadow-sm">
-              <img src={img(e.img, 120, 120)} className="h-16 w-16 rounded-xl object-cover" alt="" />
+              <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl"><Img seed={e.img} w={120} h={120} className="h-full w-full object-cover" alt={e.title} /></div>
               <div className="flex-1"><p className="text-[13.5px] font-semibold text-[#241F1A]">{e.title}</p><p className="text-[12px] text-[#241F1A]/55">{fmtINR(e.price)} · Live</p></div>
               <span className="rounded-full bg-[#1F3D2E]/10 px-2.5 py-1 text-[11px] font-semibold text-[#1F3D2E]">Active</span>
             </div>
@@ -1779,7 +1810,7 @@ function HostDashboard({ requests, setRequests, toast }) {
 
       {tab === "Profile" && (
         <div className="mt-6 flex items-center gap-4 rounded-2xl bg-white p-5 shadow-sm">
-          <img src={img("host-profile-owner", 120, 120)} className="h-16 w-16 rounded-full object-cover" alt="" />
+          <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full"><Img seed="indian-woman-cooking" w={120} h={120} className="h-full w-full object-cover" alt="Sumitra Devi" /></div>
           <div><p className="font-semibold text-[#241F1A]">Sumitra Devi</p><p className="text-[12.5px] text-[#241F1A]/55">Home Chef · Khunti, Jharkhand</p><VerifiedBadge /></div>
         </div>
       )}
@@ -1793,7 +1824,7 @@ function ProfilePage({ savedIds, go }) {
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
       <div className="flex items-center gap-4 rounded-3xl bg-white p-6 shadow-sm">
-        <img src={img("traveler-profile", 140, 140)} className="h-20 w-20 rounded-full object-cover" alt="" />
+        <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full"><Img seed="traveler-profile" w={140} h={140} className="h-full w-full object-cover" alt="Ananya Kapoor" /></div>
         <div>
           <h1 className="font-[Fraunces] text-[22px] font-semibold text-[#241F1A]">Ananya Kapoor</h1>
           <p className="text-[13px] text-[#241F1A]/55">Traveler · Joined 2026</p>
