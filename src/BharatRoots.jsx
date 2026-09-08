@@ -23,16 +23,31 @@ const FONT_IMPORT = `@import url('https://fonts.googleapis.com/css2?family=Fraun
 const CATEGORIES = ["Nature", "Food", "Culture", "Crafts", "Festivals", "Community"];
 
 const DESTINATIONS = [
-  { id: "d1", name: "Dassam Falls", district: "Ranchi", tags: ["Nature"], img: "waterfall-jharkhand-1", blurb: "A 44-ft cascade over layered granite, ringed by sal forest.", rating: 4.6, duration: "Half day", budget: "Budget" },
-  { id: "d2", name: "Hundru Falls", district: "Ranchi", tags: ["Nature"], img: "waterfall-jharkhand-2", blurb: "Jharkhand's tallest falls, dropping 322 ft into a forest gorge.", rating: 4.7, duration: "Half day", budget: "Budget" },
-  { id: "d3", name: "Betla National Park", district: "Latehar", tags: ["Nature", "Community"], img: "forest-tiger-reserve", blurb: "Tiger reserve trails run by community forest guides.", rating: 4.5, duration: "1 day", budget: "Moderate" },
-  { id: "d4", name: "Netarhat", district: "Latehar", tags: ["Nature"], img: "hill-station-sunrise", blurb: "The 'Queen of Chotanagpur' — pine ridges and sunrise points.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
-  { id: "d5", name: "Deoghar", district: "Deoghar", tags: ["Culture", "Festivals"], img: "temple-town-india", blurb: "A pilgrim town with centuries-old temple rituals and street food.", rating: 4.4, duration: "1 day", budget: "Budget" },
-  { id: "d6", name: "Ranchi", district: "Ranchi", tags: ["Culture", "Food", "Community"], img: "city-market-india", blurb: "The state capital — tribal museums, markets, and home kitchens.", rating: 4.5, duration: "1 day", budget: "Moderate" },
-  { id: "d7", name: "Saranda Forest", district: "West Singhbhum", tags: ["Nature", "Community"], img: "dense-sal-forest", blurb: "Asia's largest sal forest, home to Ho community villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
-  { id: "d8", name: "Patratu Valley", district: "Ramgarh", tags: ["Nature"], img: "valley-winding-road", blurb: "A hairpin valley road looped around a reservoir.", rating: 4.6, duration: "Half day", budget: "Budget" },
-  { id: "d9", name: "Panchghagh Falls", district: "Khunti, Ranchi", tags: ["Nature", "Community"], img: "five-stream-waterfall", blurb: "A five-stream cascade beside a Munda village few tourists find.", rating: 4.7, emerging: true, duration: "Half day", budget: "Budget" },
-  { id: "d10", name: "Itkhori", district: "Chatra", tags: ["Culture", "Festivals"], img: "ancient-buddhist-jain-site", blurb: "A quiet Buddhist–Jain–Hindu confluence site with centuries-old carvings.", rating: 4.5, emerging: true, duration: "1 day", budget: "Budget" },
+  // Jharkhand
+  { id: "d1", name: "Dassam Falls", district: "Ranchi", state: "Jharkhand", tags: ["Nature"], img: "waterfall-jharkhand-1", blurb: "A 44-ft cascade over layered granite, ringed by sal forest.", rating: 4.6, duration: "Half day", budget: "Budget" },
+  { id: "d2", name: "Hundru Falls", district: "Ranchi", state: "Jharkhand", tags: ["Nature"], img: "waterfall-jharkhand-2", blurb: "Jharkhand's tallest falls, dropping 322 ft into a forest gorge.", rating: 4.7, duration: "Half day", budget: "Budget" },
+  { id: "d3", name: "Betla National Park", district: "Latehar", state: "Jharkhand", tags: ["Nature", "Community"], img: "forest-tiger-reserve", blurb: "Tiger reserve trails run by community forest guides.", rating: 4.5, duration: "1 day", budget: "Moderate" },
+  { id: "d4", name: "Netarhat", district: "Latehar", state: "Jharkhand", tags: ["Nature"], img: "hill-station-sunrise", blurb: "The 'Queen of Chotanagpur' — pine ridges and sunrise points.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
+  { id: "d5", name: "Deoghar", district: "Deoghar", state: "Jharkhand", tags: ["Culture", "Festivals"], img: "temple-town-india", blurb: "A pilgrim town with centuries-old temple rituals and street food.", rating: 4.4, duration: "1 day", budget: "Budget" },
+  { id: "d6", name: "Ranchi", district: "Ranchi", state: "Jharkhand", tags: ["Culture", "Food", "Community"], img: "city-market-india", blurb: "The state capital — tribal museums, markets, and home kitchens.", rating: 4.5, duration: "1 day", budget: "Moderate" },
+  { id: "d7", name: "Saranda Forest", district: "West Singhbhum", state: "Jharkhand", tags: ["Nature", "Community"], img: "dense-sal-forest", blurb: "Asia's largest sal forest, home to Ho community villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
+  { id: "d8", name: "Patratu Valley", district: "Ramgarh", state: "Jharkhand", tags: ["Nature"], img: "valley-winding-road", blurb: "A hairpin valley road looped around a reservoir.", rating: 4.6, duration: "Half day", budget: "Budget" },
+  { id: "d9", name: "Panchghagh Falls", district: "Khunti", state: "Jharkhand", tags: ["Nature", "Community"], img: "five-stream-waterfall", blurb: "A five-stream cascade beside a Munda village few tourists find.", rating: 4.7, emerging: true, duration: "Half day", budget: "Budget" },
+  { id: "d10", name: "Itkhori", district: "Chatra", state: "Jharkhand", tags: ["Culture", "Festivals"], img: "ancient-buddhist-jain-site", blurb: "A quiet Buddhist–Jain–Hindu confluence site with centuries-old carvings.", rating: 4.5, emerging: true, duration: "1 day", budget: "Budget" },
+  // Rajasthan
+  { id: "d11", name: "Amber Fort & Jaipur Bazaars", district: "Jaipur", state: "Rajasthan", tags: ["Culture", "Crafts"], img: "jaipur-amber-fort", blurb: "A hilltop Rajput fort above a pink city of block-print bazaars.", rating: 4.7, duration: "1 day", budget: "Moderate" },
+  { id: "d12", name: "Pushkar Lake & Dunes", district: "Pushkar", state: "Rajasthan", tags: ["Culture", "Festivals"], img: "pushkar-lake-camel", blurb: "A holy lake town ringed by desert dunes and camel fairs.", rating: 4.6, duration: "1 day", budget: "Budget" },
+  // Kerala
+  { id: "d13", name: "Alleppey Backwaters", district: "Alappuzha", state: "Kerala", tags: ["Nature", "Community"], img: "kerala-backwaters-houseboat", blurb: "Palm-fringed canals threaded by houseboats and coir villages.", rating: 4.8, duration: "1 day", budget: "Moderate" },
+  { id: "d14", name: "Munnar Tea Hills", district: "Idukki", state: "Kerala", tags: ["Nature"], img: "munnar-tea-plantation", blurb: "Rolling tea estates and mist-wrapped Western Ghats ridgelines.", rating: 4.7, duration: "2+ days", budget: "Moderate" },
+  // Himachal Pradesh
+  { id: "d15", name: "McLeod Ganj Monastery Trail", district: "Kangra", state: "Himachal Pradesh", tags: ["Culture", "Nature"], img: "mcleodganj-monastery", blurb: "Tibetan monasteries, prayer flags and pine-ridge cafés above Dharamshala.", rating: 4.6, duration: "1 day", budget: "Budget" },
+  { id: "d16", name: "Spiti Valley High Desert", district: "Lahaul and Spiti", state: "Himachal Pradesh", tags: ["Nature"], img: "spiti-valley-desert", blurb: "A cold-desert valley of ancient monasteries above 12,000 ft.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
+  // Tamil Nadu
+  { id: "d17", name: "Madurai Meenakshi Temple Quarter", district: "Madurai", state: "Tamil Nadu", tags: ["Culture"], img: "madurai-temple-quarter", blurb: "A 2,500-year-old temple town with towering painted gopurams.", rating: 4.7, duration: "1 day", budget: "Budget" },
+  { id: "d18", name: "Ooty Nilgiri Hills", district: "Nilgiris", state: "Tamil Nadu", tags: ["Nature"], img: "ooty-nilgiri-hills", blurb: "Colonial hill-station gardens and blue-mountain tea country.", rating: 4.5, duration: "2+ days", budget: "Moderate" },
+  // Meghalaya
+  { id: "d19", name: "Cherrapunji Living Root Bridges", district: "East Khasi Hills", state: "Meghalaya", tags: ["Nature", "Community"], img: "meghalaya-root-bridge", blurb: "Centuries-old bridges grown from rubber-fig roots by Khasi villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
 ];
 
 const PERSONAS = [
@@ -56,8 +71,11 @@ const DISCOVER_CATEGORIES = [
 // Very small keyword→intent mapper for the "smart search" prototype simulation
 function parseIntent(qRaw) {
   const q = (qRaw || "").toLowerCase();
-  const knownPlaces = [...new Set(DESTINATIONS.map((d) => d.district))];
-  const location = knownPlaces.find((p) => q.includes(p.toLowerCase().split(",")[0]));
+  const knownPlaces = [...new Set([
+    ...DESTINATIONS.map((d) => d.district.split(",")[0]),
+    ...DESTINATIONS.map((d) => d.state),
+  ])];
+  const location = knownPlaces.find((p) => q.includes(p.toLowerCase()));
   const interestMap = {
     Food: ["food", "cuisine", "eat", "kitchen", "thali", "litti"],
     Nature: ["nature", "waterfall", "falls", "forest", "trek", "hike", "wildlife"],
@@ -73,23 +91,51 @@ function parseIntent(qRaw) {
 }
 
 const HOSTS = [
-  { id: "h1", name: "Sumitra Devi", role: "Home Chef", location: "Khunti, Ranchi", langs: ["Hindi", "Nagpuri"], experiences: 3, rating: 4.9, verified: true, img: "indian-woman-cooking", bio: "Cooks Munda tribal thali using recipes from her grandmother, foraged greens and mahua." },
-  { id: "h2", name: "Birsa Munda Tudu", role: "Local Guide", location: "Saranda, West Singhbhum", langs: ["Ho", "Hindi", "English"], experiences: 4, rating: 4.8, verified: true, img: "indian-man-forest-guide", bio: "Third-generation forest tracker leading walks through Saranda's sal groves." },
-  { id: "h3", name: "Lakshmi Oraon", role: "Artisan", location: "Netarhat", langs: ["Hindi", "Kurukh"], experiences: 2, rating: 4.7, verified: true, img: "indian-woman-weaving", bio: "Weaves Sohrai wall art and bamboo craft, teaches motifs passed down four generations." },
-  { id: "h4", name: "Rupesh Mahato", role: "Cultural Performer", location: "Ranchi", langs: ["Hindi", "Nagpuri", "English"], experiences: 5, rating: 4.9, verified: true, img: "indian-folk-dancer", bio: "Leads a Chhau dance troupe performing mythological repertoire at village functions." },
-  { id: "h5", name: "Kajal Kumari", role: "Community Host", location: "Deoghar", langs: ["Hindi", "Bengali"], experiences: 2, rating: 4.6, verified: true, img: "indian-woman-temple", bio: "Coordinates pilgrim-season homestays and storytelling evenings for her street collective." },
-  { id: "h6", name: "Anil Hansda", role: "Local Guide", location: "Betla, Latehar", langs: ["Santali", "Hindi"], experiences: 3, rating: 4.7, verified: true, img: "indian-man-nature-guide", bio: "Ex-forest department tracker, now leads dawn safaris and bird walks in Betla." },
+  // Jharkhand
+  { id: "h1", name: "Sumitra Devi", role: "Home Chef", location: "Khunti, Jharkhand", langs: ["Hindi", "Nagpuri"], experiences: 3, rating: 4.9, verified: true, img: "indian-woman-cooking", bio: "Cooks Munda tribal thali using recipes from her grandmother, foraged greens and mahua." },
+  { id: "h2", name: "Birsa Munda Tudu", role: "Local Guide", location: "Saranda, Jharkhand", langs: ["Ho", "Hindi", "English"], experiences: 4, rating: 4.8, verified: true, img: "indian-man-forest-guide", bio: "Third-generation forest tracker leading walks through Saranda's sal groves." },
+  { id: "h3", name: "Lakshmi Oraon", role: "Artisan", location: "Netarhat, Jharkhand", langs: ["Hindi", "Kurukh"], experiences: 2, rating: 4.7, verified: true, img: "indian-woman-weaving", bio: "Weaves Sohrai wall art and bamboo craft, teaches motifs passed down four generations." },
+  { id: "h4", name: "Rupesh Mahato", role: "Cultural Performer", location: "Ranchi, Jharkhand", langs: ["Hindi", "Nagpuri", "English"], experiences: 5, rating: 4.9, verified: true, img: "indian-folk-dancer", bio: "Leads a Chhau dance troupe performing mythological repertoire at village functions." },
+  { id: "h5", name: "Kajal Kumari", role: "Community Host", location: "Deoghar, Jharkhand", langs: ["Hindi", "Bengali"], experiences: 2, rating: 4.6, verified: true, img: "indian-woman-temple", bio: "Coordinates pilgrim-season homestays and storytelling evenings for her street collective." },
+  { id: "h6", name: "Anil Hansda", role: "Local Guide", location: "Betla, Jharkhand", langs: ["Santali", "Hindi"], experiences: 3, rating: 4.7, verified: true, img: "indian-man-nature-guide", bio: "Ex-forest department tracker, now leads dawn safaris and bird walks in Betla." },
+  // Rajasthan
+  { id: "h7", name: "Radha Sharma", role: "Home Chef", location: "Jaipur, Rajasthan", langs: ["Hindi", "Rajasthani"], experiences: 3, rating: 4.8, verified: true, img: "rajasthani-woman-cooking", bio: "Cooks dal baati churma over coals in a courtyard kitchen inside the walled city." },
+  { id: "h8", name: "Devraj Singh Rathore", role: "Local Guide", location: "Pushkar, Rajasthan", langs: ["Hindi", "English"], experiences: 4, rating: 4.7, verified: true, img: "rajasthani-man-camel", bio: "Runs sunset dune camps and camel-fair walks his family has hosted for three generations." },
+  // Kerala
+  { id: "h9", name: "Thomas Varghese", role: "Local Guide", location: "Alappuzha, Kerala", langs: ["Malayalam", "English"], experiences: 3, rating: 4.9, verified: true, img: "kerala-man-boatman", bio: "Poles a family houseboat through backwater villages, stopping at coir workshops and toddy shops." },
+  { id: "h10", name: "Ammini Nair", role: "Home Chef", location: "Munnar, Kerala", langs: ["Malayalam", "English"], experiences: 2, rating: 4.8, verified: true, img: "kerala-woman-cooking", bio: "Prepares a full banana-leaf sadya using spices grown on her own tea-hill plot." },
+  // Himachal Pradesh
+  { id: "h11", name: "Tenzin Dolma", role: "Cultural Performer", location: "McLeod Ganj, Himachal Pradesh", langs: ["Tibetan", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "tibetan-woman-momo", bio: "Teaches Tibetan momo-folding and butter-tea brewing between monastery shifts." },
+  { id: "h12", name: "Karma Namgyal", role: "Local Guide", location: "Spiti Valley, Himachal Pradesh", langs: ["Hindi", "English"], experiences: 3, rating: 4.9, verified: true, img: "spiti-man-guide", bio: "High-altitude trekking guide connecting travelers with Spiti's monastery villages." },
+  // Tamil Nadu
+  { id: "h13", name: "Meenal Iyer", role: "Home Chef", location: "Madurai, Tamil Nadu", langs: ["Tamil", "English"], experiences: 2, rating: 4.7, verified: true, img: "tamil-woman-cooking", bio: "Grinds fresh Chettinad spice blends and teaches a five-course home-style meal." },
+  // Meghalaya
+  { id: "h14", name: "Banriskhem Lyngdoh", role: "Local Guide", location: "Cherrapunji, Meghalaya", langs: ["Khasi", "English"], experiences: 2, rating: 4.9, verified: true, img: "khasi-man-guide", bio: "Leads treks across the living root bridges his village has tended for generations." },
 ];
 
 const EXPERIENCES = [
-  { id: "e1", title: "Munda Tribal Thali & Foraging Walk", category: "Food", host: "h1", location: "Khunti, Ranchi", duration: "3 hrs", price: 900, rating: 4.9, img: "tribal-food-thali", desc: "Forage seasonal greens with Sumitra, then cook and share a Munda thali in her courtyard kitchen." },
-  { id: "e2", title: "Chhau Mask & Dance Evening", category: "Culture", host: "h4", location: "Ranchi", duration: "2 hrs", price: 600, rating: 4.8, img: "chhau-dance-mask", desc: "Watch a masked Chhau performance and try on a hand-painted mask backstage." },
-  { id: "e3", title: "Sohrai Wall Art Workshop", category: "Crafts", host: "h3", location: "Netarhat", duration: "2.5 hrs", price: 750, rating: 4.7, img: "sohrai-wall-art", desc: "Learn natural-pigment Sohrai motifs on paper panels to take home." },
-  { id: "e4", title: "Saranda Sal Forest Trek", category: "Nature", host: "h2", location: "West Singhbhum", duration: "4 hrs", price: 1100, rating: 4.9, img: "sal-forest-trek", desc: "A guided walk through Asia's largest sal forest with a Ho tracker." },
-  { id: "e5", title: "Village Storytelling by Firelight", category: "Culture", host: "h5", location: "Deoghar", duration: "1.5 hrs", price: 400, rating: 4.6, img: "campfire-storytelling", desc: "Oral legends of the region told over a wood fire, with tea and snacks." },
-  { id: "e6", title: "Betla Dawn Nature Walk", category: "Nature", host: "h6", location: "Latehar", duration: "3 hrs", price: 800, rating: 4.7, img: "dawn-forest-walk", desc: "An early trail walk tracking deer, peafowl and forest birdsong with a former ranger." },
-  { id: "e7", title: "Home-style Litti Chokha Kitchen", category: "Food", host: "h1", location: "Khunti, Ranchi", duration: "2 hrs", price: 550, rating: 4.8, img: "litti-chokha", desc: "Roast litti over coals and mash chokha the way it's done at home, not at a stall." },
-  { id: "e8", title: "Bamboo Craft & Basket Weaving", category: "Crafts", host: "h3", location: "Netarhat", duration: "3 hrs", price: 700, rating: 4.6, img: "bamboo-basket-weaving", desc: "Split, soak and weave bamboo strips into a small basket under Lakshmi's guidance." },
+  // Jharkhand
+  { id: "e1", title: "Munda Tribal Thali & Foraging Walk", category: "Food", host: "h1", location: "Khunti, Jharkhand", duration: "3 hrs", price: 900, rating: 4.9, img: "tribal-food-thali", desc: "Forage seasonal greens with Sumitra, then cook and share a Munda thali in her courtyard kitchen." },
+  { id: "e2", title: "Chhau Mask & Dance Evening", category: "Culture", host: "h4", location: "Ranchi, Jharkhand", duration: "2 hrs", price: 600, rating: 4.8, img: "chhau-dance-mask", desc: "Watch a masked Chhau performance and try on a hand-painted mask backstage." },
+  { id: "e3", title: "Sohrai Wall Art Workshop", category: "Crafts", host: "h3", location: "Netarhat, Jharkhand", duration: "2.5 hrs", price: 750, rating: 4.7, img: "sohrai-wall-art", desc: "Learn natural-pigment Sohrai motifs on paper panels to take home." },
+  { id: "e4", title: "Saranda Sal Forest Trek", category: "Nature", host: "h2", location: "West Singhbhum, Jharkhand", duration: "4 hrs", price: 1100, rating: 4.9, img: "sal-forest-trek", desc: "A guided walk through Asia's largest sal forest with a Ho tracker." },
+  { id: "e5", title: "Village Storytelling by Firelight", category: "Culture", host: "h5", location: "Deoghar, Jharkhand", duration: "1.5 hrs", price: 400, rating: 4.6, img: "campfire-storytelling", desc: "Oral legends of the region told over a wood fire, with tea and snacks." },
+  { id: "e6", title: "Betla Dawn Nature Walk", category: "Nature", host: "h6", location: "Latehar, Jharkhand", duration: "3 hrs", price: 800, rating: 4.7, img: "dawn-forest-walk", desc: "An early trail walk tracking deer, peafowl and forest birdsong with a former ranger." },
+  { id: "e7", title: "Home-style Litti Chokha Kitchen", category: "Food", host: "h1", location: "Khunti, Jharkhand", duration: "2 hrs", price: 550, rating: 4.8, img: "litti-chokha", desc: "Roast litti over coals and mash chokha the way it's done at home, not at a stall." },
+  { id: "e8", title: "Bamboo Craft & Basket Weaving", category: "Crafts", host: "h3", location: "Netarhat, Jharkhand", duration: "3 hrs", price: 700, rating: 4.6, img: "bamboo-basket-weaving", desc: "Split, soak and weave bamboo strips into a small basket under Lakshmi's guidance." },
+  // Rajasthan
+  { id: "e9", title: "Dal Baati Churma Home Kitchen", category: "Food", host: "h7", location: "Jaipur, Rajasthan", duration: "2 hrs", price: 700, rating: 4.8, img: "dal-baati-churma", desc: "Bake baati over coals and crush churma the way Radha's family has for generations." },
+  { id: "e10", title: "Sunset Dune Camp & Camel Walk", category: "Nature", host: "h8", location: "Pushkar, Rajasthan", duration: "3 hrs", price: 1000, rating: 4.7, img: "pushkar-camel-sunset", desc: "Ride out to the dunes for sunset chai and desert folk songs around a fire." },
+  // Kerala
+  { id: "e11", title: "Kerala Sadya Home Kitchen", category: "Food", host: "h10", location: "Munnar, Kerala", duration: "2.5 hrs", price: 850, rating: 4.8, img: "kerala-sadya-banana-leaf", desc: "Cook a full banana-leaf sadya with spices grown on Ammini's own tea-hill plot." },
+  { id: "e12", title: "Backwater Canoe & Coir Village Walk", category: "Nature", host: "h9", location: "Alappuzha, Kerala", duration: "3 hrs", price: 950, rating: 4.9, img: "kerala-canoe-backwater", desc: "Pole a canoe through quiet canals and stop at a family-run coir workshop." },
+  // Himachal Pradesh
+  { id: "e13", title: "Tibetan Momo & Butter Tea Kitchen", category: "Food", host: "h11", location: "McLeod Ganj, Himachal Pradesh", duration: "2 hrs", price: 600, rating: 4.8, img: "tibetan-momo-kitchen", desc: "Fold momos and churn butter tea with Tenzin between monastery bells." },
+  { id: "e14", title: "Spiti Monastery & Village Trek", category: "Nature", host: "h12", location: "Spiti Valley, Himachal Pradesh", duration: "5 hrs", price: 1400, rating: 4.9, img: "spiti-monastery-trek", desc: "Walk between cliffside monasteries and mud-brick villages above 12,000 ft." },
+  // Tamil Nadu
+  { id: "e15", title: "Chettinad Spice Kitchen", category: "Food", host: "h13", location: "Madurai, Tamil Nadu", duration: "2 hrs", price: 650, rating: 4.7, img: "chettinad-spice-kitchen", desc: "Grind a fresh Chettinad masala and cook a five-course meal from scratch." },
+  // Meghalaya
+  { id: "e16", title: "Living Root Bridge Trek & Khasi Village Stay", category: "Nature", host: "h14", location: "Cherrapunji, Meghalaya", duration: "6 hrs", price: 1300, rating: 4.9, img: "root-bridge-trek", desc: "Cross centuries-old root bridges and share a meal in a Khasi village home." },
 ];
 
 const EVENTS = [
@@ -108,11 +154,25 @@ const EVENTS = [
     desc: "The Sarhul spring festival marking the sal trees' bloom, with a procession and shared community meal.",
   },
   {
-    id: "ev3", title: "Karma Harvest Night", host: "h2", location: "West Singhbhum",
+    id: "ev3", title: "Karma Harvest Night", host: "h2", location: "West Singhbhum, Jharkhand",
     date: "20 Sep 2026", img: "harvest-night-drums",
     includes: ["Karam tree ritual", "Folk drumming", "Rice beer tasting"],
     flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted",
     desc: "An evening harvest ritual with drumming and dance around the Karam tree, hosted by the village council.",
+  },
+  {
+    id: "ev4", title: "Pushkar Camel Fair Camp Night", host: "h8", location: "Pushkar, Rajasthan",
+    date: "18 Nov 2026", img: "pushkar-fair-night",
+    includes: ["Camel trading grounds", "Desert folk music", "Bonfire dinner"],
+    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
+    desc: "A night camped at the edge of India's largest camel fair, with folk musicians around the fire.",
+  },
+  {
+    id: "ev5", title: "Onam Sadya Community Feast", host: "h10", location: "Munnar, Kerala",
+    date: "15 Sep 2026", img: "onam-sadya-feast",
+    includes: ["Pookalam flower rangoli", "26-dish banana-leaf sadya", "Boat race stories"],
+    flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted",
+    desc: "Kerala's harvest festival feast, shared on a banana leaf with a tea-hill host family.",
   },
 ];
 
@@ -308,7 +368,7 @@ function DestinationCard({ d, saved, onToggleSave, onOpen }) {
       <div className="relative h-44 overflow-hidden">
         <Img seed={d.img} alt={d.name} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
         <SaveButton active={saved} onToggle={(e) => { e.stopPropagation(); onToggleSave(d.id); }} className="absolute right-3 top-3" />
-        <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-semibold text-[#1F3D2E]">{d.district}</span>
+        <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-semibold text-[#1F3D2E]">{d.district}, {d.state}</span>
       </div>
       <div className="p-4">
         <div className="flex items-start justify-between gap-2">
@@ -571,7 +631,7 @@ function Footer({ go }) {
           </div>
         </div>
         <div className="mt-10 flex flex-col items-center gap-2 border-t border-[#F6F1E4]/10 pt-6 text-center">
-          <p className="font-[Fraunces] text-[15px] text-[#F6F1E4]/80">Built for Jharkhand. Designed to scale across Bharat.</p>
+          <p className="font-[Fraunces] text-[15px] text-[#F6F1E4]/80">Built for Bharat. Rooted in every state.</p>
           <button onClick={() => go("demo")} className="text-[10.5px] text-[#F6F1E4]/25 hover:text-[#F6F1E4]/50">SIH jury demo control</button>
         </div>
       </div>
@@ -581,7 +641,7 @@ function Footer({ go }) {
 
 /* ------------------------------ SEARCH -------------------------------- */
 
-const DEFAULT_SUGGESTIONS = ["tribal food", "waterfalls near Ranchi", "tribal art", "folk music", "cultural festivals", "local experiences"];
+const DEFAULT_SUGGESTIONS = ["tribal food", "backwaters in Kerala", "tribal art", "folk music", "Rajasthan festivals", "local experiences"];
 
 // Returns a small set of typed result-groups, mimicking an intent-aware
 // search-as-you-type dropdown. Prototype simulation only — no real model.
@@ -690,9 +750,9 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
           <path d="M250 40C150 140 90 220 90 300a160 160 0 00320 0c0-80-60-160-160-260z" fill="#E3A857" />
         </svg>
         <div className="relative mx-auto max-w-3xl text-center">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[12px] font-medium text-[#E3A857]"><Leaf size={12} /> Jharkhand — Active ecosystem</span>
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[12px] font-medium text-[#E3A857]"><Leaf size={12} /> {new Set(DESTINATIONS.map((d) => d.state)).size} states — Live ecosystem</span>
           <h1 className="mt-5 font-[Fraunces] text-[34px] font-semibold leading-[1.1] sm:text-[52px]">Don't just visit India.<br />Experience it.</h1>
-          <p className="mx-auto mt-4 max-w-xl text-[15px] text-[#F6F1E4]/70 sm:text-[17px]">Discover Jharkhand through its landscapes, food, traditions and the people who keep its culture alive.</p>
+          <p className="mx-auto mt-4 max-w-xl text-[15px] text-[#F6F1E4]/70 sm:text-[17px]">Discover India through its landscapes, food, traditions and the people who keep its culture alive.</p>
           <div className="mx-auto mt-8 flex max-w-lg items-center gap-2 rounded-2xl bg-white p-2 shadow-xl">
             <Search size={18} className="ml-2 text-[#241F1A]/40" />
             <input
@@ -807,15 +867,17 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
 
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-7xl text-center">
-          <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Starting From Jharkhand</p>
-          <h2 className="mx-auto mt-2 max-w-xl font-[Fraunces] text-[24px] font-semibold text-[#241F1A]">Jharkhand is our starting ecosystem — connecting its landscapes, indigenous traditions, local food and community experiences.</h2>
+          <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Live Across Bharat</p>
+          <h2 className="mx-auto mt-2 max-w-xl font-[Fraunces] text-[24px] font-semibold text-[#241F1A]">A growing pan-India ecosystem — connecting landscapes, indigenous traditions, local food and community experiences state by state.</h2>
           <div className="mx-auto mt-8 flex max-w-3xl flex-wrap justify-center gap-2.5">
-            <span className="rounded-full bg-[#1F3D2E] px-4 py-2 text-[13px] font-semibold text-white transition active:scale-[0.97]">Jharkhand — Active</span>
-            {["West Bengal", "Odisha", "Bihar", "Chhattisgarh", "Rajasthan", "Kerala"].map((s) => (
+            {[...new Set(DESTINATIONS.map((d) => d.state))].map((s) => (
+              <span key={s} className="rounded-full bg-[#1F3D2E] px-4 py-2 text-[13px] font-semibold text-white transition active:scale-[0.97]">{s} — Active</span>
+            ))}
+            {["West Bengal", "Goa", "Bihar", "Chhattisgarh", "Uttarakhand", "Gujarat"].map((s) => (
               <span key={s} className="rounded-full bg-[#241F1A]/6 px-4 py-2 text-[13px] font-medium text-[#241F1A]/50">{s} — Coming Soon</span>
             ))}
           </div>
-          <p className="mt-8 font-[Fraunces] text-[17px] text-[#241F1A]">Built for Jharkhand. Designed to scale across Bharat.</p>
+          <p className="mt-8 font-[Fraunces] text-[17px] text-[#241F1A]">Built for Bharat. Rooted in every state.</p>
         </div>
       </section>
     </div>
@@ -826,6 +888,7 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
 
 function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
   const [q, setQ] = useState(initialFilters?.q || "");
+  const [state, setState] = useState("All");
   const [district, setDistrict] = useState("All");
   const [cat, setCat] = useState(initialFilters?.category || "All");
   const [budget, setBudget] = useState("Any");
@@ -839,23 +902,25 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
 
   useEffect(() => { const t = setTimeout(() => setLoading(false), 500); return () => clearTimeout(t); }, []);
 
-  const districts = ["All", ...new Set(DESTINATIONS.map((d) => d.district))];
+  const states = ["All", ...new Set(DESTINATIONS.map((d) => d.state))];
+  const districts = ["All", ...new Set(DESTINATIONS.filter((d) => state === "All" || d.state === state).map((d) => d.district))];
 
   const results = useMemo(() => {
     let r = DESTINATIONS.filter((d) =>
+      (state === "All" || d.state === state) &&
       (district === "All" || d.district === district) &&
       (cat === "All" || d.tags.includes(cat)) &&
       (budget === "Any" || d.budget === budget) &&
       (duration === "Any" || d.duration === duration) &&
       (minRating === "Any" || d.rating >= parseFloat(minRating)) &&
       (!communityOnly || d.tags.includes("Community")) &&
-      (q === "" || d.name.toLowerCase().includes(q.toLowerCase()) || d.blurb.toLowerCase().includes(q.toLowerCase()) || d.tags.some(t=>t.toLowerCase().includes(q.toLowerCase())))
+      (q === "" || d.name.toLowerCase().includes(q.toLowerCase()) || d.blurb.toLowerCase().includes(q.toLowerCase()) || d.tags.some(t=>t.toLowerCase().includes(q.toLowerCase())) || d.state.toLowerCase().includes(q.toLowerCase()))
     );
     if (sort === "Highest rated") r = [...r].sort((a, b) => b.rating - a.rating);
     if (sort === "Popular") r = [...r].sort((a, b) => b.rating - a.rating).reverse();
     if (sort === "New experiences") r = [...r].slice().reverse();
     return r;
-  }, [q, district, cat, budget, duration, minRating, communityOnly, sort]);
+  }, [q, state, district, cat, budget, duration, minRating, communityOnly, sort]);
 
   const relatedExperiences = useMemo(() => {
     if (!intent.interests.length) return [];
@@ -864,8 +929,8 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Explore Jharkhand</h1>
-      <p className="mt-1 text-[14px] text-[#241F1A]/60">Find places, people and experiences worth discovering — {results.length} destinations across {districts.length - 1} districts.</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Explore Bharat</h1>
+      <p className="mt-1 text-[14px] text-[#241F1A]/60">Find places, people and experiences worth discovering — {results.length} destinations across {states.length - 1} states.</p>
 
       {initialFilters?.q && (intent.interests.length > 0 || intent.location) && (
         <div className="mt-5 rounded-2xl bg-[#1F3D2E]/6 p-4">
@@ -891,6 +956,9 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
+        <select value={state} onChange={(e) => { setState(e.target.value); setDistrict("All"); }} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
+          {states.map((s) => <option key={s}>{s}</option>)}
+        </select>
         <select value={district} onChange={(e) => setDistrict(e.target.value)} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
           {districts.map((d) => <option key={d}>{d}</option>)}
         </select>
@@ -1334,7 +1402,7 @@ function buildReasoning(interests, group, budget) {
   if (interests.includes("Crafts")) bits.push("includes a hands-on artisan workshop");
   if (!bits.length) bits.push("matches the interests you selected");
   const groupNote = group === "Family" ? " and keeps a relaxed pace suited to families" : group === "Solo" ? " and leaves room for spontaneous detours, ideal for solo travel" : "";
-  return { text: `This itinerary ${bits.join(" and ")}${groupNote}.`, matchedExp };
+  return { text: `This itinerary ${bits.join(" and ")}${groupNote}.`, matchedExp, matchedDest };
 }
 
 function GenerationProgress({ stageIndex }) {
@@ -1383,14 +1451,15 @@ function PlanTrip({ go, onSaveItinerary }) {
       setTimeout(() => setStageIndex(i), i * 500)
     );
     setTimeout(() => {
-      const { text, matchedExp } = buildReasoning(interests, group, budget);
-      const nature = interests.includes("Nature") ? "Netarhat" : "Hundru Falls";
+      const { text, matchedExp, matchedDest } = buildReasoning(interests, group, budget);
+      const nature = DESTINATIONS.find((d) => d.state === matchedDest.state && d.tags.includes("Nature"))?.name || matchedDest.name;
+      const arrivalCity = matchedDest.district.split(",")[0];
       setItinerary({
-        title: `${duration} Jharkhand Cultural Escape`,
+        title: `${duration} ${matchedDest.state} Cultural Escape`,
         reasoning: text,
         interests,
         days: [
-          { d: 1, plan: ["Arrive in Ranchi", "Local food experience", "Cultural storytelling evening"] },
+          { d: 1, plan: [`Arrive in ${arrivalCity}`, "Local food experience", "Cultural storytelling evening"] },
           { d: 2, plan: [`Nature destination (${nature})`, "Artisan workshop", "Local home dinner"] },
           { d: 3, plan: ["Community experience with a host", "Handicraft market", "Return journey"] },
         ],
@@ -1453,7 +1522,7 @@ function PlanTrip({ go, onSaveItinerary }) {
       {itinerary && (
         <div className="mt-6">
           <span className="inline-flex items-center gap-1 rounded-full bg-[#1F3D2E]/10 px-2.5 py-1 text-[11px] font-semibold text-[#1F3D2E]"><Sparkles size={11} /> AI-generated recommendation • Prototype</span>
-          <h2 className="mt-2 font-[Fraunces] text-[22px] font-semibold text-[#241F1A]">Your Jharkhand Journey</h2>
+          <h2 className="mt-2 font-[Fraunces] text-[22px] font-semibold text-[#241F1A]">Your Bharat Journey</h2>
           <p className="text-[13.5px] text-[#241F1A]/55">{itinerary.title}</p>
 
           <div className="mt-4 rounded-2xl border border-[#1F3D2E]/15 bg-[#1F3D2E]/5 p-4">
@@ -1711,7 +1780,7 @@ function HostDashboard({ requests, setRequests, toast }) {
       {tab === "Profile" && (
         <div className="mt-6 flex items-center gap-4 rounded-2xl bg-white p-5 shadow-sm">
           <img src={img("host-profile-owner", 120, 120)} className="h-16 w-16 rounded-full object-cover" alt="" />
-          <div><p className="font-semibold text-[#241F1A]">Sumitra Devi</p><p className="text-[12.5px] text-[#241F1A]/55">Home Chef · Khunti, Ranchi</p><VerifiedBadge /></div>
+          <div><p className="font-semibold text-[#241F1A]">Sumitra Devi</p><p className="text-[12.5px] text-[#241F1A]/55">Home Chef · Khunti, Jharkhand</p><VerifiedBadge /></div>
         </div>
       )}
     </div>
@@ -1828,19 +1897,19 @@ function Bar({ label, value, max, color = "#1F3D2E" }) {
 
 function AdminDashboard() {
   const interest = [["Nature", 82], ["Food", 74], ["Culture", 68], ["Crafts", 51], ["Festivals", 44]];
-  const dest = [["Netarhat", 91], ["Saranda Forest", 85], ["Hundru Falls", 79], ["Ranchi", 70], ["Deoghar", 58]];
+  const dest = [["Netarhat", 91], ["Munnar Tea Hills", 85], ["Amber Fort & Jaipur Bazaars", 79], ["Alleppey Backwaters", 74], ["Cherrapunji Root Bridges", 58]];
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
       <div className="flex items-center justify-between">
         <div>
           <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Tourism Intelligence</p>
-          <h1 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">Jharkhand Tourism Intelligence</h1>
+          <h1 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">Bharat Tourism Intelligence</h1>
         </div>
         <span className="rounded-full bg-[#241F1A]/8 px-3 py-1.5 text-[11.5px] font-semibold text-[#241F1A]/60">Prototype Data</span>
       </div>
 
       <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-        {[["Total Visitors","12,480"],["Active Destinations",DESTINATIONS.length],["Cultural Experiences",EXPERIENCES.length],["Community Hosts",HOSTS.length],["Popular Dest.","Netarhat"],["Emerging Dest.","Saranda Forest"]].map(([l,v])=>(
+        {[["Total Visitors","12,480"],["Active Destinations",DESTINATIONS.length],["Cultural Experiences",EXPERIENCES.length],["Community Hosts",HOSTS.length],["Popular Dest.","Netarhat"],["Emerging Dest.","Cherrapunji"]].map(([l,v])=>(
           <div key={l} className="rounded-2xl bg-white p-4 shadow-sm">
             <p className="font-[Fraunces] text-[19px] font-semibold text-[#1F3D2E]">{v}</p>
             <p className="mt-0.5 text-[11px] text-[#241F1A]/55">{l}</p>
@@ -1920,7 +1989,7 @@ function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-14 text-center sm:px-6">
       <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">From visiting places to experiencing cultures</h1>
-      <p className="mt-4 text-[14.5px] leading-relaxed text-[#241F1A]/65">BharatRoots is a community-driven smart tourism platform connecting travelers, local communities, cultural experiences and destinations — starting in Jharkhand, built to scale across India. It is a prototype built for Smart India Hackathon 2026.</p>
+      <p className="mt-4 text-[14.5px] leading-relaxed text-[#241F1A]/65">BharatRoots is a community-driven smart tourism platform connecting travelers, local communities, cultural experiences and destinations across India. It is a prototype built for Smart India Hackathon 2026.</p>
       <span className="mt-6 inline-block rounded-full bg-[#241F1A]/8 px-4 py-1.5 text-[12px] font-semibold text-[#241F1A]/60">Prototype — SIH 2026</span>
     </div>
   );

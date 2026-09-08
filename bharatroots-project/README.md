@@ -1,0 +1,31 @@
+# BharatRoots
+
+A community-driven smart eco-cultural tourism platform prototype (SIH demo).
+
+## Run it locally
+
+Requires [Node.js](https://nodejs.org) 18 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the URL Vite prints (usually http://localhost:5173).
+
+## Build for production
+
+```bash
+npm run build
+npm run preview   # to preview the production build locally
+```
+
+## Notes
+
+- Images are pulled at runtime from `picsum.photos` — you'll need an internet
+  connection for photos to load. Everything else (routing, interactions,
+  mock data) works fully offline.
+- Fonts (Fraunces, Inter) load from Google Fonts automatically.
+- This is a front-end prototype only — there is no backend, and all data
+  (destinations, hosts, experiences, requests) is mocked in
+  `src/BharatRoots.jsx`.
