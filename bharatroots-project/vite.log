@@ -7,3 +7,515 @@
 
   ➜  Local:   http://127.0.0.1:5173/
   ➜  press h + enter to show help
+12:52:10 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:52:41 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:52:54 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:53:24 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:53:35 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:55:40 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:56:15 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:56:28 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:56:39 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:57:06 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:57:58 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:58:09 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:58:36 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:58:36 pm [vite] Internal server error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1918:8)
+
+  1916 |           ))}
+  1917 |         </div>
+> 1918 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1919 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1920 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1921 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+  Plugin: vite:react-babel
+  File: D:/Project/SIH/bharatroots-project/bharatroots-project/src/BharatRoots.jsx:1918:8
+  1916|            ))}
+  1917|          </div>
+  1918|          <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+     |          ^
+  1919|            <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1920|            <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+      at constructor (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:6620:19)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4758:18)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11357:23)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4780:20)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11007:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11002:21)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10968:27)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10974:21)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10929:17)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at JSXParserMixin.parseExpressionBase (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10805:23)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4648:31)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4727:36)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+12:58:44 pm [vite] Pre-transform error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1918:8)
+
+  1916 |           ))}
+  1917 |         </div>
+> 1918 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1919 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1920 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1921 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+12:58:49 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:58:49 pm [vite] Internal server error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+  Plugin: vite:react-babel
+  File: D:/Project/SIH/bharatroots-project/bharatroots-project/src/BharatRoots.jsx:1919:8
+  1917|            ))}
+  1918|          </div>
+  1919|          <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+     |          ^
+  1920|            <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921|            <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+      at constructor (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:6620:19)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4758:18)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11357:23)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4780:20)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11007:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11002:21)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10968:27)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10974:21)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10929:17)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at JSXParserMixin.parseExpressionBase (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10805:23)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4648:31)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4727:36)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+12:58:52 pm [vite] Pre-transform error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+12:58:52 pm [vite] Internal server error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+  Plugin: vite:react-babel
+  File: D:/Project/SIH/bharatroots-project/bharatroots-project/src/BharatRoots.jsx:1919:8
+  1917|            ))}
+  1918|          </div>
+  1919|          <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+     |          ^
+  1920|            <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921|            <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+      at constructor (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:6620:19)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4758:18)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11357:23)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4780:20)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11007:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11002:21)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10968:27)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10974:21)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10929:17)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at JSXParserMixin.parseExpressionBase (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10805:23)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4648:31)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4727:36)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+12:58:54 pm [vite] Internal server error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+  Plugin: vite:react-babel
+  File: D:/Project/SIH/bharatroots-project/bharatroots-project/src/BharatRoots.jsx:1919:8
+  1917|            ))}
+  1918|          </div>
+  1919|          <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+     |          ^
+  1920|            <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921|            <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+      at constructor (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:6620:19)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4758:18)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11357:23)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4780:20)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11007:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11002:21)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10968:27)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10974:21)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10929:17)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at JSXParserMixin.parseExpressionBase (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10805:23)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4648:31)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4727:36)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+12:59:20 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css
+12:59:20 pm [vite] Internal server error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+  Plugin: vite:react-babel
+  File: D:/Project/SIH/bharatroots-project/bharatroots-project/src/BharatRoots.jsx:1919:8
+  1917|            ))}
+  1918|          </div>
+  1919|          <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+     |          ^
+  1920|            <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921|            <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+      at constructor (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:6620:19)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4758:18)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11357:23)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4780:20)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11007:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11002:21)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10968:27)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10974:21)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10929:17)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at JSXParserMixin.parseExpressionBase (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10805:23)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4648:31)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4727:36)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+12:59:20 pm [vite] Pre-transform error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+12:59:55 pm [vite] Internal server error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+  Plugin: vite:react-babel
+  File: D:/Project/SIH/bharatroots-project/bharatroots-project/src/BharatRoots.jsx:1919:8
+  1917|            ))}
+  1918|          </div>
+  1919|          <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+     |          ^
+  1920|            <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921|            <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+      at constructor (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:6620:19)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4758:18)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11357:23)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4780:20)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11007:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11002:21)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10968:27)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10974:21)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10929:17)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at JSXParserMixin.parseExpressionBase (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10805:23)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4648:31)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4727:36)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+12:59:57 pm [vite] Internal server error: D:\Project\SIH\bharatroots-project\bharatroots-project\src\BharatRoots.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (1919:8)
+
+  1917 |           ))}
+  1918 |         </div>
+> 1919 |         <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+       |         ^
+  1920 |           <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921 |           <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+  1922 |           <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+  Plugin: vite:react-babel
+  File: D:/Project/SIH/bharatroots-project/bharatroots-project/src/BharatRoots.jsx:1919:8
+  1917|            ))}
+  1918|          </div>
+  1919|          <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+     |          ^
+  1920|            <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+  1921|            <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+      at constructor (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:6620:19)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4758:18)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11357:23)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4780:20)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11007:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11002:21)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10968:27)
+      at JSXParserMixin.parseExprOp (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10974:21)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10929:17)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at JSXParserMixin.parseExpressionBase (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10805:23)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10801:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4648:31)
+      at JSXParserMixin.jsxParseElementAt (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4727:36)
+      at JSXParserMixin.jsxParseElement (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4765:17)
+      at JSXParserMixin.parseExprAtom (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:4775:19)
+      at JSXParserMixin.parseExprSubscripts (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11102:23)
+      at JSXParserMixin.parseUpdate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11087:21)
+      at JSXParserMixin.parseMaybeUnary (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11067:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10920:61)
+      at JSXParserMixin.parseExprOps (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10925:23)
+      at JSXParserMixin.parseMaybeConditional (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10902:23)
+      at JSXParserMixin.parseMaybeAssign (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10852:21)
+      at D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:39
+      at JSXParserMixin.allowInAnd (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12455:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:10821:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:12522:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\Project\SIH\bharatroots-project\node_modules\@babel\parser\lib\index.js:11701:28)
+1:00:08 pm [vite] hmr update /src/BharatRoots.jsx, /src/index.css

@@ -138,12 +138,12 @@ const HOSTS = [
   { id: "h13", name: "Meenal Iyer", role: "Home Chef", location: "Madurai, Tamil Nadu", langs: ["Tamil", "English"], experiences: 2, rating: 4.7, verified: true, img: "tamil-woman-cooking", bio: "Grinds fresh Chettinad spice blends and teaches a five-course home-style meal." },
   // Meghalaya
   { id: "h14", name: "Banriskhem Lyngdoh", role: "Local Guide", location: "Cherrapunji, Meghalaya", langs: ["Khasi", "English"], experiences: 2, rating: 4.9, verified: true, img: "khasi-man-guide", bio: "Leads treks across the living root bridges his village has tended for generations." },
-  { id: "h15", name: "Harpreet Kaur", role: "Home Chef & Performer", location: "Amritsar, Punjab", langs: ["Punjabi", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "punjabi-woman-host", bio: "Shares Punjabi home cooking, folk songs and harvest-season traditions." },
-  { id: "h16", name: "Madhumita Roy", role: "Home Chef & Storyteller", location: "Kolkata, West Bengal", langs: ["Bengali", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "bengali-woman-host", bio: "Hosts Bengali home meals and stories of music, books and neighbourhood traditions." },
-  { id: "h17", name: "Ranjit Das", role: "Cultural Host", location: "Guwahati, Assam", langs: ["Assamese", "Hindi", "English"], experiences: 2, rating: 4.7, verified: true, img: "assamese-man-host", bio: "Introduces guests to Assamese food, Bihu dance and handwoven mekhela chador traditions." },
-  { id: "h18", name: "Sasmita Patnaik", role: "Artisan & Home Chef", location: "Puri, Odisha", langs: ["Odia", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "odia-woman-host", bio: "Combines Odia temple food traditions with Pattachitra painting stories." },
+  { id: "h15", name: "Harpreet Kaur", role: "Cultural Performer", location: "Amritsar, Punjab", langs: ["Punjabi", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "punjabi-woman-host", bio: "Shares Punjabi home cooking, folk songs and harvest-season traditions." },
+  { id: "h16", name: "Madhumita Roy", role: "Storyteller", location: "Kolkata, West Bengal", langs: ["Bengali", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "bengali-woman-host", bio: "Hosts Bengali home meals and stories of music, books and neighbourhood traditions." },
+  { id: "h17", name: "Ranjit Das", role: "Cultural Performer", location: "Guwahati, Assam", langs: ["Assamese", "Hindi", "English"], experiences: 2, rating: 4.7, verified: true, img: "assamese-man-host", bio: "Introduces guests to Assamese food, Bihu dance and handwoven mekhela chador traditions." },
+  { id: "h18", name: "Sasmita Patnaik", role: "Artisan", location: "Puri, Odisha", langs: ["Odia", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "odia-woman-host", bio: "Combines Odia temple food traditions with Pattachitra painting stories." },
   { id: "h19", name: "Jignesh Bhatt", role: "Community Host", location: "Bhuj, Gujarat", langs: ["Gujarati", "Hindi", "English"], experiences: 2, rating: 4.7, verified: true, img: "gujarati-man-host", bio: "Welcomes visitors into Kutch food, folk music and craft-community traditions." },
-  { id: "h20", name: "Ananya Mishra", role: "Heritage Host", location: "Varanasi, Uttar Pradesh", langs: ["Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "varanasi-woman-host", bio: "Connects visitors with Varanasi's living heritage, weaving and festival traditions." },
+  { id: "h20", name: "Ananya Mishra", role: "Community Host", location: "Varanasi, Uttar Pradesh", langs: ["Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "varanasi-woman-host", bio: "Connects visitors with Varanasi's living heritage, weaving and festival traditions." },
   { id: "h21", name: "Vikheto Kire", role: "Community Host", location: "Kohima, Nagaland", langs: ["English", "Nagamese", "Hindi"], experiences: 1, rating: 4.8, verified: true, img: "naga-man-host", bio: "Introduces guests to Naga community traditions, music and responsibly hosted celebrations." },
   { id: "h22", name: "Sunita Jha", role: "Madhubani Artist", location: "Madhubani, Bihar", langs: ["Maithili", "Hindi"], experiences: 1, rating: 4.8, verified: true, img: "madhubani-artist", bio: "Paints Mithila stories using natural pigments and teaches the art in her home studio." },
   { id: "h23", name: "Firoza Khan", role: "Blue Pottery Artisan", location: "Jaipur, Rajasthan", langs: ["Hindi", "English"], experiences: 1, rating: 4.7, verified: true, img: "blue-pottery-artisan", bio: "Keeps Jaipur's blue pottery techniques alive through small, hands-on workshops." },
@@ -195,15 +195,15 @@ const EXPERIENCES = [
 
 const EVENTS = [
   { id: "ev1", title: "Diwali on the Ghats", host: "h20", location: "Varanasi, Uttar Pradesh", date: "Dates announced locally", img: "diwali-varanasi-ghats", includes: ["Diyas", "Ghat traditions", "Local sweets"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Public", desc: "A respectfully hosted introduction to Diwali traditions along Varanasi's living heritage landscape." },
-  { id: "ev2", title: "Holi Community Celebration", host: "h7", location: "Jaipur, Rajasthan", date: "Dates announced locally", img: "holi-rajasthan", includes: ["Natural colours", "Folk music", "Home food"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community Hosted", desc: "A small, host-guided Holi gathering with clear community etiquette and participation rules." },
-  { id: "ev3", title: "Onam Sadya Community Feast", host: "h10", location: "Munnar, Kerala", date: "Dates announced locally", img: "onam-sadya-feast", includes: ["Pookalam", "Sadya feast", "Local stories"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "A Kerala harvest celebration shared with a tea-hill host family." },
-  { id: "ev4", title: "Pongal Harvest Kitchen", host: "h13", location: "Madurai, Tamil Nadu", date: "Dates announced locally", img: "pongal-tamil-nadu", includes: ["Pongal cooking", "Kolam", "Harvest traditions"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "Learn the food, threshold art and harvest customs that shape Pongal celebrations." },
+  { id: "ev2", title: "Holi Community Celebration", host: "h7", location: "Jaipur, Rajasthan", date: "Dates announced locally", img: "holi-rajasthan", includes: ["Natural colours", "Folk music", "Home food"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community", desc: "A small, host-guided Holi gathering with clear community etiquette and participation rules." },
+  { id: "ev3", title: "Onam Sadya Community Feast", host: "h10", location: "Munnar, Kerala", date: "Dates announced locally", img: "onam-sadya-feast", includes: ["Pookalam", "Sadya feast", "Local stories"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community", desc: "A Kerala harvest celebration shared with a tea-hill host family." },
+  { id: "ev4", title: "Pongal Harvest Kitchen", host: "h13", location: "Madurai, Tamil Nadu", date: "Dates announced locally", img: "pongal-tamil-nadu", includes: ["Pongal cooking", "Kolam", "Harvest traditions"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Community", desc: "Learn the food, threshold art and harvest customs that shape Pongal celebrations." },
   { id: "ev5", title: "Bihu Spring Gathering", host: "h17", location: "Guwahati, Assam", date: "Dates announced locally", img: "bihu-assam", includes: ["Bihu dance", "Handloom", "Assamese food"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Public", desc: "A community-hosted introduction to Assamese spring traditions, music and dress." },
   { id: "ev6", title: "Durga Puja Neighbourhood Walk", host: "h16", location: "Kolkata, West Bengal", date: "Dates announced locally", img: "durga-puja-kolkata", includes: ["Pandal stories", "Craft traditions", "Bengali food"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Public", desc: "Explore the art, neighbourhood rituals and food traditions around Durga Puja." },
-  { id: "ev7", title: "Navratri Garba Evening", host: "h19", location: "Bhuj, Gujarat", date: "Dates announced locally", img: "navratri-garba-gujarat", includes: ["Garba", "Folk dress", "Community music"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community Hosted", desc: "A guided Garba evening that introduces local customs before participation." },
-  { id: "ev8", title: "Sarhul Spring Festival", host: "h4", location: "Ranchi, Jharkhand", date: "Dates announced locally", img: "sarhul-jharkhand", includes: ["Sal-flower rituals", "Dhol procession", "Community feast"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "A respectful introduction to the spring festival marking the sal trees' bloom." },
-  { id: "ev9", title: "Tusu Harvest Traditions", host: "h2", location: "West Singhbhum, Jharkhand", date: "Dates announced locally", img: "tusu-jharkhand", includes: ["Harvest songs", "Community crafts", "Local food"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community Hosted", desc: "A small community gathering around Tusu songs, harvest traditions and village craft." },
-  { id: "ev10", title: "Hornbill Cultural Gathering", host: "h21", location: "Kohima, Nagaland", date: "Dates announced locally", img: "hornbill-nagaland", includes: ["Music", "Craft traditions", "Community stories"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "A host-led cultural introduction that follows community permissions and event guidance." },
+  { id: "ev7", title: "Navratri Garba Evening", host: "h19", location: "Bhuj, Gujarat", date: "Dates announced locally", img: "navratri-garba-gujarat", includes: ["Garba", "Folk dress", "Community music"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community", desc: "A guided Garba evening that introduces local customs before participation." },
+  { id: "ev8", title: "Sarhul Spring Festival", host: "h4", location: "Ranchi, Jharkhand", date: "Dates announced locally", img: "sarhul-jharkhand", includes: ["Sal-flower rituals", "Dhol procession", "Community feast"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community", desc: "A respectful introduction to the spring festival marking the sal trees' bloom." },
+  { id: "ev9", title: "Tusu Harvest Traditions", host: "h2", location: "West Singhbhum, Jharkhand", date: "Dates announced locally", img: "tusu-jharkhand", includes: ["Harvest songs", "Community crafts", "Local food"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community", desc: "A small community gathering around Tusu songs, harvest traditions and village craft." },
+  { id: "ev10", title: "Hornbill Cultural Gathering", host: "h21", location: "Kohima, Nagaland", date: "Dates announced locally", img: "hornbill-nagaland", includes: ["Music", "Craft traditions", "Community stories"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community", desc: "A host-led cultural introduction that follows community permissions and event guidance." },
 ];
 
 const REQUESTS_SEED = [
@@ -348,8 +348,8 @@ function EmergingBadge() {
 
 const PRIVACY_META = {
   Public: { icon: Globe2, note: "Anyone can discover and request to join." },
-  "Community Hosted": { icon: Users, note: "Visible to selected visitors — request required." },
-  Private: { icon: ShieldAlert, note: "Not publicly listed. Host approval required." },
+  Community: { icon: Users, note: "Privacy protected. Host approval required." },
+  Private: { icon: ShieldAlert, note: "Privacy protected. Host approval required." },
 };
 
 function PrivacyBadge({ level, size = 11 }) {
@@ -465,7 +465,7 @@ function HostCard({ h, onOpen }) {
         <Rating value={h.rating} />
         <span className="text-[12px] text-[#241F1A]/50">{h.experiences} experiences</span>
       </div>
-      <div className="mt-3"><VerifiedBadge /></div>
+      <div className="mt-3"><VerifiedBadge label="Prototype Verified" /></div>
     </div>
   );
 }
@@ -1335,13 +1335,13 @@ function CulturePage({ savedIds, toggleSave, openExperience }) {
 
 /* ------------------------------ EVENTS -------------------------------- */
 
-function EventsList({ openEvent }) {
+function EventsList({ events, openEvent }) {
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">India Celebrates Differently</h1>
-      <p className="mt-1 max-w-xl text-[14px] text-[#241F1A]/60">Host-controlled festivals from across India. Dates follow local calendars and are announced by hosts or communities.</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Celebrate With the Community</h1>
+      <p className="mt-1 max-w-2xl text-[14px] text-[#241F1A]/60">Discover cultural festivals, community celebrations, traditional ceremonies, public cultural events and host-approved cultural experiences across India.</p>
       <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {EVENTS.map((ev) => <EventCard key={ev.id} ev={ev} onOpen={openEvent} />)}
+        {events.map((ev) => <EventCard key={ev.id} ev={ev} onOpen={openEvent} />)}
       </div>
     </div>
   );
@@ -1423,11 +1423,16 @@ function EventDetail({ ev, onBack, onRequest }) {
             <p className="mt-1">
               {ev.privacy === "Private"
                 ? "This is a private community occasion. Your request is reviewed personally by the host — attendance is never automatic, and only details the host chooses to share are shown here."
-                : ev.privacy === "Community Hosted"
+                : ev.privacy === "Community"
                 ? "Only visitors the host chooses to invite can request a spot. This event isn't openly discoverable outside BharatRoots."
                 : "Anyone can request to join. The host still reviews each request before confirming."}
             </p>
           </div>
+          {ev.privacy !== "Public" && (
+            <div className="mt-3 flex flex-wrap gap-2">
+              {['Host approval required', 'Privacy protected', 'Community guidelines'].map((label) => <span key={label} className="rounded-full bg-[#1F3D2E]/8 px-3 py-1.5 text-[12px] font-semibold text-[#1F3D2E]">{label}</span>)}
+            </div>
+          )}
         </div>
         <div className="sm:col-span-1">
           <div className="sticky top-24 rounded-2xl bg-white p-5 shadow-sm">
@@ -1450,7 +1455,7 @@ function EventDetail({ ev, onBack, onRequest }) {
 
 function Communities({ openHost }) {
   const [role, setRole] = useState("All");
-  const roles = ["All", "Local Guide", "Home Chef", "Artisan", "Cultural Performer", "Community Host"];
+  const roles = ["All", "Local Guide", "Home Chef", "Artisan", "Cultural Performer", "Storyteller", "Community Host"];
   const results = HOSTS.filter((h) => role === "All" || h.role === role);
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
@@ -1468,7 +1473,7 @@ function Communities({ openHost }) {
   );
 }
 
-function HostDetail({ h, onBack }) {
+function HostDetail({ h, onBack, openExperience }) {
   const exps = EXPERIENCES.filter((e) => e.host === h.id);
   return (
     <div className="mx-auto max-w-4xl px-4 py-6 sm:px-6">
@@ -1476,21 +1481,22 @@ function HostDetail({ h, onBack }) {
       <div className="flex flex-col items-center gap-3 rounded-3xl bg-white p-8 text-center shadow-sm">
         <div className="relative mx-auto h-24 w-24 overflow-hidden rounded-full"><Img seed={h.img} w={200} h={200} className="h-full w-full object-cover" alt={h.name} /></div>
         <h1 className="font-[Fraunces] text-[24px] font-semibold text-[#241F1A]">{h.name}</h1>
-        <p className="text-[13.5px] text-[#C1633D]">{h.role} · {h.location}</p>
-        <div className="flex items-center gap-3"><Rating value={h.rating} /><VerifiedBadge /></div>
+        <p className="text-[13.5px] text-[#C1633D]">{h.role}</p>
+        <p className="flex items-center gap-1.5 text-[13px] text-[#241F1A]/55"><MapPin size={14} /> State / City: {h.location}</p>
+        <div className="flex items-center gap-3"><Rating value={h.rating} /><VerifiedBadge label="Prototype Verified" /></div>
         <p className="max-w-md text-[14px] text-[#241F1A]/70">{h.bio}</p>
         <p className="flex items-center gap-1.5 text-[13px] text-[#241F1A]/55"><Globe2 size={14} /> {h.langs.join(", ")}</p>
       </div>
       <h3 className="mt-8 font-[Fraunces] text-[18px] font-semibold text-[#241F1A]">Experiences by {h.name.split(" ")[0]}</h3>
       <div className="mt-3 grid grid-cols-1 gap-5 sm:grid-cols-2">
         {exps.map((e) => (
-          <div key={e.id} className="flex items-center gap-3 rounded-2xl bg-white p-3 shadow-sm">
+          <button key={e.id} onClick={() => openExperience(e)} className="flex w-full items-center gap-3 rounded-2xl bg-white p-3 text-left shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
             <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl"><Img seed={e.img} w={140} h={140} className="h-full w-full object-cover" alt={e.title} /></div>
             <div className="flex-1">
               <p className="text-[13.5px] font-semibold text-[#241F1A]">{e.title}</p>
               <p className="text-[12px] text-[#241F1A]/55">{fmtINR(e.price)} · {e.duration}</p>
             </div>
-          </div>
+          </button>
         ))}
       </div>
     </div>
@@ -1778,21 +1784,38 @@ function BecomeHost({ onSubmitted }) {
 
 /* ------------------------------ HOST DASHBOARD -------------------------------- */
 
-function HostDashboard({ requests, setRequests, toast }) {
+function HostDashboard({ requests, setRequests, events, setEvents, toast }) {
   const [tab, setTab] = useState("Overview");
-  const [eventPrivacy, setEventPrivacy] = useState(() => Object.fromEntries(EVENTS.map((ev) => [ev.id, ev.privacy])));
+  const [eventPrivacy, setEventPrivacy] = useState(() => Object.fromEntries(events.map((ev) => [ev.id, ev.privacy])));
+  const [eventDraft, setEventDraft] = useState({ title: "", location: "", privacy: "Community" });
   const tabs = ["Overview", "My Experiences", "Requests", "Events", "Reviews", "Earnings", "Profile"];
   const pending = requests.filter((r) => r.status === "Pending").length;
   const approved = requests.filter((r) => r.status === "Approved").length;
 
   function changePrivacy(id, level) {
     setEventPrivacy((p) => ({ ...p, [id]: level }));
+    setEvents((current) => current.map((event) => event.id === id ? { ...event, privacy: level } : event));
     toast(`Visibility set to ${level}`);
   }
 
   function act(id, status) {
     setRequests((rs) => rs.map((r) => (r.id === id ? { ...r, status } : r)));
     toast(status === "Approved" ? "Request approved" : "Request rejected");
+  }
+
+  function createEvent() {
+    if (!eventDraft.title || !eventDraft.location) return;
+    const id = `ev-custom-${Date.now()}`;
+    const event = {
+      id, title: eventDraft.title, host: "h1", location: eventDraft.location, date: "Dates announced locally",
+      img: "community-cultural-event", includes: ["Host-approved participation", "Community guidelines"],
+      flags: ["Host-controlled", "Consent-based"], type: "Cultural event", privacy: eventDraft.privacy,
+      desc: "A host-created cultural event. Participation remains subject to the host's approval and community guidance.",
+    };
+    setEvents((current) => [event, ...current]);
+    setEventPrivacy((current) => ({ ...current, [id]: eventDraft.privacy }));
+    setEventDraft({ title: "", location: "", privacy: "Community" });
+    toast("Cultural event created");
   }
 
   return (
@@ -1868,8 +1891,9 @@ function HostDashboard({ requests, setRequests, toast }) {
       )}
 
       {tab === "Events" && (
+        <>
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
-          {EVENTS.map((ev) => (
+          {events.map((ev) => (
             <div key={ev.id} className="rounded-2xl bg-white p-4 shadow-sm">
               <div className="flex items-start justify-between gap-2">
                 <div>
@@ -1893,6 +1917,19 @@ function HostDashboard({ requests, setRequests, toast }) {
             </div>
           ))}
         </div>
+        <div className="mt-4 rounded-2xl border border-dashed border-[#241F1A]/20 bg-white p-4">
+          <p className="text-[13.5px] font-semibold text-[#241F1A]">Create cultural event</p>
+          <p className="mt-1 text-[12px] text-[#241F1A]/55">Hosts choose privacy before an event is shared. Private and Community events require approval.</p>
+          <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+            <input value={eventDraft.title} onChange={(e) => setEventDraft({ ...eventDraft, title: e.target.value })} placeholder="Event title" className="rounded-xl border border-[#241F1A]/12 px-3 py-2 text-[13px] outline-none focus:border-[#1F3D2E]" />
+            <input value={eventDraft.location} onChange={(e) => setEventDraft({ ...eventDraft, location: e.target.value })} placeholder="City, State" className="rounded-xl border border-[#241F1A]/12 px-3 py-2 text-[13px] outline-none focus:border-[#1F3D2E]" />
+            <select value={eventDraft.privacy} onChange={(e) => setEventDraft({ ...eventDraft, privacy: e.target.value })} className="rounded-xl border border-[#241F1A]/12 bg-white px-3 py-2 text-[13px] outline-none focus:border-[#1F3D2E]">
+              {Object.keys(PRIVACY_META).map((level) => <option key={level}>{level}</option>)}
+            </select>
+          </div>
+          <button onClick={createEvent} disabled={!eventDraft.title || !eventDraft.location} className="mt-3 rounded-full bg-[#1F3D2E] px-4 py-2 text-[12.5px] font-semibold text-white disabled:opacity-40">Create event</button>
+        </div>
+        </>
       )}
 
       {tab === "Reviews" && (
@@ -2198,6 +2235,7 @@ export default function BharatRoots() {
   const [selectedHost, setSelectedHost] = useState(null);
   const [requestOpen, setRequestOpen] = useState(null); // {title}
   const [requests, setRequests] = useState(REQUESTS_SEED);
+  const [events, setEvents] = useState(EVENTS);
   const [itinerary, setItinerary] = useState(null);
   const [persona, setPersona] = useState(null);
   const [onboardingOpen, setOnboardingOpen] = useState(true);
@@ -2247,6 +2285,15 @@ export default function BharatRoots() {
     toast(share ? "Share link copied (prototype)" : "Itinerary saved");
   }
 
+  function submitRequest(form) {
+    if (requestOpen?.kind === "event") {
+      setRequests((rs) => [...rs, { id: `r${Date.now()}`, visitor: form.name, experience: requestOpen.title, date: "Participation request", status: "Pending", eventId: requestOpen.eventId }]);
+      toast("Participation request sent for host approval");
+      return;
+    }
+    toast("Request sent to host");
+  }
+
   let body;
   if (route === "home") body = <Home go={go} query={query} setQuery={setQuery} onSubmitSearch={submitSearch} savedIds={savedIds} toggleSave={toggleSave} openDestination={openDestination} openExperience={openExperience} persona={persona} />;
   else if (route === "explore") body = <Explore initialFilters={routeParams} savedIds={savedIds} toggleSave={toggleSave} openDestination={openDestination} />;
@@ -2260,13 +2307,13 @@ export default function BharatRoots() {
   else if (route === "culture") body = <ExperiencesList savedIds={savedIds} toggleSave={toggleSave} openExperience={openExperience} />;
   else if (route === "experience-detail" && selectedExp) body = <ExperienceDetail e={selectedExp} saved={savedIds.has(selectedExp.id)} onToggleSave={toggleSave} onBack={() => go("experiences")} onRequest={() => setRequestOpen({ title: selectedExp.title })} />;
   else if (route === "food") body = <FoodPage savedIds={savedIds} toggleSave={toggleSave} openExperience={openExperience} />;
-  else if (route === "events") body = <EventsList openEvent={openEvent} />;
-  else if (route === "event-detail" && selectedEvent) body = <EventDetail ev={selectedEvent} onBack={() => go("events")} onRequest={() => setRequestOpen({ title: selectedEvent.title })} />;
+  else if (route === "events") body = <EventsList events={events} openEvent={openEvent} />;
+  else if (route === "event-detail" && selectedEvent) body = <EventDetail ev={selectedEvent} onBack={() => go("events")} onRequest={() => setRequestOpen({ title: selectedEvent.title, kind: "event", eventId: selectedEvent.id })} />;
   else if (route === "communities") body = <Communities openHost={openHost} />;
-  else if (route === "host-detail" && selectedHost) body = <HostDetail h={selectedHost} onBack={() => go("communities")} />;
+  else if (route === "host-detail" && selectedHost) body = <HostDetail h={selectedHost} onBack={() => go("communities")} openExperience={openExperience} />;
   else if (route === "plan-trip") body = <PlanTrip go={go} onSaveItinerary={saveItinerary} />;
   else if (route === "become-host") body = <BecomeHost onSubmitted={() => toast("Application received")} />;
-  else if (route === "host") body = <HostDashboard requests={requests} setRequests={setRequests} toast={toast} />;
+  else if (route === "host") body = <HostDashboard requests={requests} setRequests={setRequests} events={events} setEvents={setEvents} toast={toast} />;
   else if (route === "profile") body = <ProfilePage savedIds={savedIds} go={go} />;
   else if (route === "saved") body = <SavedPage savedIds={savedIds} toggleSave={toggleSave} openDestination={openDestination} openExperience={openExperience} />;
   else if (route === "trip") body = <TripPage itinerary={itinerary} go={go} />;
@@ -2330,7 +2377,7 @@ export default function BharatRoots() {
         open={!!requestOpen}
         onClose={() => setRequestOpen(null)}
         title={requestOpen?.title || ""}
-        onSubmit={() => toast("Request sent to host")}
+        onSubmit={submitRequest}
       />
 
       <OnboardingModal

@@ -20,14 +20,14 @@ const FONT_IMPORT = `@import url('https://fonts.googleapis.com/css2?family=Fraun
 
 /* ------------------------------ MOCK DATA -------------------------------- */
 
-const CATEGORIES = ["Nature", "Food", "Culture", "Crafts", "Festivals", "Community"];
+const CATEGORIES = ["Nature", "Food", "Culture", "Crafts", "Heritage", "Festivals", "Community"];
 
 const DESTINATIONS = [
   { id: "d1", name: "Dassam Falls", district: "Ranchi", state: "Jharkhand", tags: ["Nature"], img: "waterfall-jharkhand-1", blurb: "A 44-ft cascade over layered granite, ringed by sal forest.", rating: 4.6, duration: "Half day", budget: "Budget" },
-  { id: "d11", name: "Amber Fort & Jaipur Bazaars", district: "Jaipur", state: "Rajasthan", tags: ["Culture", "Crafts"], img: "jaipur-amber-fort", blurb: "A hilltop Rajput fort above a pink city of block-print bazaars.", rating: 4.7, duration: "1 day", budget: "Moderate" },
+  { id: "d11", name: "Amber Fort & Jaipur Bazaars", district: "Jaipur", state: "Rajasthan", tags: ["Heritage", "Culture", "Crafts"], img: "jaipur-amber-fort", blurb: "A hilltop Rajput fort above a pink city of block-print bazaars.", rating: 4.7, duration: "1 day", budget: "Moderate" },
   { id: "d13", name: "Alleppey Backwaters", district: "Alappuzha", state: "Kerala", tags: ["Nature", "Community"], img: "kerala-backwaters-houseboat", blurb: "Palm-fringed canals threaded by houseboats and coir villages.", rating: 4.8, duration: "1 day", budget: "Moderate" },
   { id: "d15", name: "McLeod Ganj Monastery Trail", district: "Kangra", state: "Himachal Pradesh", tags: ["Culture", "Nature"], img: "mcleodganj-monastery", blurb: "Tibetan monasteries, prayer flags and pine-ridge cafés above Dharamshala.", rating: 4.6, duration: "1 day", budget: "Budget" },
-  { id: "d17", name: "Madurai Meenakshi Temple Quarter", district: "Madurai", state: "Tamil Nadu", tags: ["Culture"], img: "madurai-temple-quarter", blurb: "A 2,500-year-old temple town with towering painted gopurams.", rating: 4.7, duration: "1 day", budget: "Budget" },
+  { id: "d17", name: "Madurai Meenakshi Temple Quarter", district: "Madurai", state: "Tamil Nadu", tags: ["Heritage", "Culture"], img: "madurai-temple-quarter", blurb: "A 2,500-year-old temple town with towering painted gopurams.", rating: 4.7, duration: "1 day", budget: "Budget" },
   { id: "d19", name: "Cherrapunji Living Root Bridges", district: "East Khasi Hills", state: "Meghalaya", tags: ["Nature", "Community"], img: "meghalaya-root-bridge", blurb: "Centuries-old bridges grown from rubber-fig roots by Khasi villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
   { id: "d2", name: "Hundru Falls", district: "Ranchi", state: "Jharkhand", tags: ["Nature"], img: "waterfall-jharkhand-2", blurb: "Jharkhand's tallest falls, dropping 322 ft into a forest gorge.", rating: 4.7, duration: "Half day", budget: "Budget" },
   { id: "d12", name: "Pushkar Lake & Dunes", district: "Pushkar", state: "Rajasthan", tags: ["Culture", "Festivals"], img: "pushkar-lake-camel", blurb: "A holy lake town ringed by desert dunes and camel fairs.", rating: 4.6, duration: "1 day", budget: "Budget" },
@@ -36,22 +36,41 @@ const DESTINATIONS = [
   { id: "d18", name: "Ooty Nilgiri Hills", district: "Nilgiris", state: "Tamil Nadu", tags: ["Nature"], img: "ooty-nilgiri-hills", blurb: "Colonial hill-station gardens and blue-mountain tea country.", rating: 4.5, duration: "2+ days", budget: "Moderate" },
   { id: "d3", name: "Betla National Park", district: "Latehar", state: "Jharkhand", tags: ["Nature", "Community"], img: "forest-tiger-reserve", blurb: "Tiger reserve trails run by community forest guides.", rating: 4.5, duration: "1 day", budget: "Moderate" },
   { id: "d4", name: "Netarhat", district: "Latehar", state: "Jharkhand", tags: ["Nature"], img: "hill-station-sunrise", blurb: "The 'Queen of Chotanagpur' — pine ridges and sunrise points.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
-  { id: "d5", name: "Deoghar", district: "Deoghar", state: "Jharkhand", tags: ["Culture", "Festivals"], img: "temple-town-india", blurb: "A pilgrim town with centuries-old temple rituals and street food.", rating: 4.4, duration: "1 day", budget: "Budget" },
+  { id: "d5", name: "Deoghar", district: "Deoghar", state: "Jharkhand", tags: ["Heritage", "Culture", "Festivals"], img: "temple-town-india", blurb: "A pilgrim town with centuries-old temple rituals and street food.", rating: 4.4, duration: "1 day", budget: "Budget" },
   { id: "d6", name: "Ranchi", district: "Ranchi", state: "Jharkhand", tags: ["Culture", "Food", "Community"], img: "city-market-india", blurb: "The state capital — tribal museums, markets, and home kitchens.", rating: 4.5, duration: "1 day", budget: "Moderate" },
   { id: "d7", name: "Saranda Forest", district: "West Singhbhum", state: "Jharkhand", tags: ["Nature", "Community"], img: "dense-sal-forest", blurb: "Asia's largest sal forest, home to Ho community villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
   { id: "d8", name: "Patratu Valley", district: "Ramgarh", state: "Jharkhand", tags: ["Nature"], img: "valley-winding-road", blurb: "A hairpin valley road looped around a reservoir.", rating: 4.6, duration: "Half day", budget: "Budget" },
   { id: "d9", name: "Panchghagh Falls", district: "Khunti", state: "Jharkhand", tags: ["Nature", "Community"], img: "five-stream-waterfall", blurb: "A five-stream cascade beside a Munda village few tourists find.", rating: 4.7, emerging: true, duration: "Half day", budget: "Budget" },
-  { id: "d10", name: "Itkhori", district: "Chatra", state: "Jharkhand", tags: ["Culture", "Festivals"], img: "ancient-buddhist-jain-site", blurb: "A quiet Buddhist–Jain–Hindu confluence site with centuries-old carvings.", rating: 4.5, emerging: true, duration: "1 day", budget: "Budget" },
-  { id: "d20", name: "Udaipur City of Lakes", district: "Udaipur", state: "Rajasthan", tags: ["Culture", "Nature"], img: "udaipur-lake-palace", blurb: "Marble palaces float above a chain of lakes ringed by the Aravallis.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
-  { id: "d21", name: "Jaisalmer Golden Fort & Desert", district: "Jaisalmer", state: "Rajasthan", tags: ["Culture", "Nature"], img: "jaisalmer-golden-fort", blurb: "A living sandstone fort rising out of the Thar desert.", rating: 4.7, emerging: true, duration: "2+ days", budget: "Premium" },
+  { id: "d10", name: "Itkhori", district: "Chatra", state: "Jharkhand", tags: ["Heritage", "Culture", "Festivals"], img: "ancient-buddhist-jain-site", blurb: "A quiet Buddhist–Jain–Hindu confluence site with centuries-old carvings.", rating: 4.5, emerging: true, duration: "1 day", budget: "Budget" },
+  { id: "d20", name: "Udaipur City of Lakes", district: "Udaipur", state: "Rajasthan", tags: ["Heritage", "Culture", "Nature"], img: "udaipur-lake-palace", blurb: "Marble palaces float above a chain of lakes ringed by the Aravallis.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
+  { id: "d21", name: "Jaisalmer Golden Fort & Desert", district: "Jaisalmer", state: "Rajasthan", tags: ["Heritage", "Culture", "Nature"], img: "jaisalmer-golden-fort", blurb: "A living sandstone fort rising out of the Thar desert.", rating: 4.7, emerging: true, duration: "2+ days", budget: "Premium" },
   { id: "d22", name: "Kochi Fort & Spice Markets", district: "Ernakulam", state: "Kerala", tags: ["Culture", "Food"], img: "kochi-fort-spice-market", blurb: "Chinese fishing nets, spice warehouses and colonial lanes by the harbor.", rating: 4.6, duration: "1 day", budget: "Moderate" },
   { id: "d23", name: "Wayanad Spice Hills", district: "Wayanad", state: "Kerala", tags: ["Nature", "Community"], img: "wayanad-spice-hills", blurb: "Plantation trails through pepper vines and cardamom groves.", rating: 4.7, emerging: true, duration: "2+ days", budget: "Moderate" },
   { id: "d24", name: "Manali Solang Valley", district: "Kullu", state: "Himachal Pradesh", tags: ["Nature"], img: "manali-solang-valley", blurb: "A glacial valley ringed by pine slopes and apple orchards.", rating: 4.6, duration: "2+ days", budget: "Moderate" },
   { id: "d25", name: "Kasol Parvati Valley", district: "Kullu", state: "Himachal Pradesh", tags: ["Nature", "Culture"], img: "kasol-parvati-valley", blurb: "A riverside valley town known for trance cafés and Israeli-Himachali food culture.", rating: 4.5, duration: "1 day", budget: "Budget" },
   { id: "d26", name: "Kanyakumari Sunrise Point", district: "Kanyakumari", state: "Tamil Nadu", tags: ["Culture", "Nature"], img: "kanyakumari-sunrise", blurb: "The southern tip of India, where three seas meet at sunrise.", rating: 4.6, duration: "1 day", budget: "Budget" },
-  { id: "d27", name: "Mahabalipuram Shore Temples", district: "Chengalpattu", state: "Tamil Nadu", tags: ["Culture", "Crafts"], img: "mahabalipuram-shore-temple", blurb: "7th-century rock-cut temples and a living stone-carving town.", rating: 4.7, duration: "1 day", budget: "Budget" },
+  { id: "d27", name: "Mahabalipuram Shore Temples", district: "Chengalpattu", state: "Tamil Nadu", tags: ["Heritage", "Culture", "Crafts"], img: "mahabalipuram-shore-temple", blurb: "7th-century rock-cut temples and a living stone-carving town.", rating: 4.7, duration: "1 day", budget: "Budget" },
   { id: "d28", name: "Dawki Crystal River", district: "West Jaintia Hills", state: "Meghalaya", tags: ["Nature"], img: "dawki-crystal-river", blurb: "Water so clear that boats appear to float mid-air.", rating: 4.8, emerging: true, duration: "1 day", budget: "Moderate" },
   { id: "d29", name: "Shillong Hill Town", district: "East Khasi Hills", state: "Meghalaya", tags: ["Culture", "Food"], img: "shillong-hill-town", blurb: "A misty hill capital known for its live-music cafés and street food.", rating: 4.5, duration: "1 day", budget: "Budget" },
+  { id: "d30", name: "Kaziranga National Park", district: "Golaghat", state: "Assam", tags: ["Nature"], img: "kaziranga-national-park", blurb: "Grassland home to the world's largest population of one-horned rhinos.", rating: 4.8, duration: "1 day", budget: "Moderate" },
+  { id: "d31", name: "Majuli River Island", district: "Majuli", state: "Assam", tags: ["Culture", "Community"], img: "majuli-river-island", blurb: "The world's largest river island, home to centuries-old Vaishnavite monasteries.", rating: 4.7, emerging: true, duration: "2+ days", budget: "Budget" },
+  { id: "d32", name: "Darjeeling Tea Gardens", district: "Darjeeling", state: "West Bengal", tags: ["Nature", "Culture"], img: "darjeeling-tea-garden", blurb: "Misty hillside estates producing some of the world's finest tea.", rating: 4.7, duration: "2+ days", budget: "Moderate" },
+  { id: "d33", name: "Kolkata Heritage Walk", district: "Kolkata", state: "West Bengal", tags: ["Heritage", "Culture"], img: "kolkata-heritage-walk", blurb: "Colonial architecture, tram lines and college-street bookstalls in the City of Joy.", rating: 4.6, duration: "1 day", budget: "Budget" },
+  { id: "d34", name: "Konark Sun Temple", district: "Puri", state: "Odisha", tags: ["Heritage", "Culture"], img: "konark-sun-temple", blurb: "A 13th-century temple carved as a colossal stone chariot to the sun god.", rating: 4.8, duration: "Half day", budget: "Budget" },
+  { id: "d35", name: "Chilika Lake", district: "Khordha", state: "Odisha", tags: ["Nature"], img: "chilika-lake-dolphins", blurb: "Asia's largest brackish lagoon, home to migratory birds and Irrawaddy dolphins.", rating: 4.6, duration: "1 day", budget: "Moderate" },
+  { id: "d36", name: "Rann of Kutch White Desert", district: "Kutch", state: "Gujarat", tags: ["Nature", "Festivals"], img: "rann-of-kutch-desert", blurb: "A blinding white salt desert that hosts the winter Rann Utsav festival.", rating: 4.8, emerging: true, duration: "2+ days", budget: "Moderate" },
+  { id: "d37", name: "Somnath Temple & Coast", district: "Gir Somnath", state: "Gujarat", tags: ["Heritage", "Culture"], img: "somnath-temple-coast", blurb: "One of India's twelve Jyotirlinga shrines, rebuilt beside the Arabian Sea.", rating: 4.7, duration: "Half day", budget: "Budget" },
+  { id: "d38", name: "Ajanta & Ellora Caves", district: "Aurangabad", state: "Maharashtra", tags: ["Heritage", "Culture"], img: "ajanta-ellora-caves", blurb: "Rock-cut Buddhist, Hindu and Jain cave temples carved over a thousand years.", rating: 4.9, duration: "1 day", budget: "Moderate" },
+  { id: "d39", name: "Mahabaleshwar Hill Station", district: "Satara", state: "Maharashtra", tags: ["Nature"], img: "mahabaleshwar-hills", blurb: "Strawberry farms and misty viewpoints across the Sahyadri range.", rating: 4.5, duration: "2+ days", budget: "Moderate" },
+  { id: "d40", name: "Hampi Ruins", district: "Ballari", state: "Karnataka", tags: ["Heritage", "Culture"], img: "hampi-ruins", blurb: "The boulder-strewn ruins of a 14th-century Vijayanagara capital.", rating: 4.9, duration: "2+ days", budget: "Budget" },
+  { id: "d41", name: "Coorg Coffee Hills", district: "Kodagu", state: "Karnataka", tags: ["Nature", "Food"], img: "coorg-coffee-hills", blurb: "Coffee and spice plantations threaded through Western Ghats mist.", rating: 4.7, duration: "2+ days", budget: "Moderate" },
+  { id: "d42", name: "Rishikesh Ganga Ghats", district: "Dehradun", state: "Uttarakhand", tags: ["Culture", "Nature"], img: "rishikesh-ganga-ghats", blurb: "Riverside ghats, yoga ashrams and evening Ganga aarti by the Himalayan foothills.", rating: 4.7, duration: "1 day", budget: "Budget" },
+  { id: "d43", name: "Valley of Flowers", district: "Chamoli", state: "Uttarakhand", tags: ["Nature"], img: "valley-of-flowers", blurb: "An alpine valley that bursts into hundreds of wildflower species each monsoon.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
+  { id: "d44", name: "Khajuraho Temples", district: "Chhatarpur", state: "Madhya Pradesh", tags: ["Heritage", "Culture"], img: "khajuraho-temples", blurb: "A UNESCO temple complex famed for its intricate medieval stone carving.", rating: 4.8, duration: "Half day", budget: "Budget" },
+  { id: "d45", name: "Pench Tiger Reserve", district: "Seoni", state: "Madhya Pradesh", tags: ["Nature"], img: "pench-tiger-reserve", blurb: "The forest that inspired The Jungle Book, still home to wild tigers.", rating: 4.7, duration: "1 day", budget: "Moderate" },
+  { id: "d46", name: "Taj Mahal & Agra Heritage Walk", district: "Agra", state: "Uttar Pradesh", tags: ["Heritage", "Culture"], img: "taj-mahal-agra", blurb: "The marble mausoleum at dawn, followed by Agra's old-city lanes and forts.", rating: 4.9, duration: "1 day", budget: "Moderate" },
+  { id: "d47", name: "Varanasi Ganga Aarti", district: "Varanasi", state: "Uttar Pradesh", tags: ["Culture", "Heritage"], img: "varanasi-ganga-aarti", blurb: "One of the world's oldest living cities, its ghats lit nightly for river ritual.", rating: 4.8, duration: "1 day", budget: "Budget" },
+  { id: "d48", name: "Amritsar Golden Temple & Street Food", district: "Amritsar", state: "Punjab", tags: ["Heritage", "Culture", "Food"], img: "amritsar-golden-temple", blurb: "A gleaming Sikh shrine ringed by a langar kitchen and a legendary street-food lane.", rating: 4.9, duration: "1 day", budget: "Budget" },
 ];
 
 const PERSONAS = [
@@ -68,9 +87,39 @@ const DISCOVER_CATEGORIES = [
   { key: "Food", icon: "🍛", title: "Food", sub: "Home kitchens, food festivals and cooking experiences." },
   { key: "Culture", icon: "🎭", title: "Culture", sub: "Dance, music, traditions and storytelling." },
   { key: "Crafts", icon: "🎨", title: "Crafts", sub: "Artisans, handicrafts and hands-on workshops." },
+  { key: "Heritage", icon: "🏛", title: "Heritage", sub: "Forts, temples, monuments and living history." },
   { key: "Festivals", icon: "🎉", title: "Festivals", sub: "Cultural celebrations and community events." },
   { key: "Community", icon: "🏡", title: "Communities", sub: "Local hosts, guides and community experiences." },
 ];
+
+// Rotating hero search placeholder examples — spans multiple regions so the
+// homepage reads as pan-India rather than any single state.
+const HERO_SEARCH_EXAMPLES = [
+  'Try "Traditional food in Rajasthan"...',
+  'Try "Tribal culture in Jharkhand"...',
+  'Try "Heritage in Tamil Nadu"...',
+  'Try "Folk festivals in Assam"...',
+];
+
+// Maps existing destination states to India's broad geographic regions, so
+// the homepage can showcase the country region-by-region instead of
+// concentrating on any one state. Regions with no live destinations yet are
+// shown as "Coming Soon", the same pattern already used for future states.
+const INDIA_REGIONS = [
+  { key: "north", label: "North India", states: ["Rajasthan", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Punjab"] },
+  { key: "south", label: "South India", states: ["Kerala", "Tamil Nadu", "Karnataka"] },
+  { key: "east", label: "East India", states: ["Jharkhand", "West Bengal", "Odisha"] },
+  { key: "west", label: "West India", states: ["Gujarat", "Goa", "Maharashtra"] },
+  { key: "northeast", label: "Northeast India", states: ["Meghalaya", "Assam"] },
+  { key: "central", label: "Central India", states: ["Madhya Pradesh", "Chhattisgarh"] },
+];
+
+// Reverse lookup: which region a given state belongs to (used by Explore's
+// Region filter, which stays in the same filtering system as State/District).
+function regionOfState(stateName) {
+  const r = INDIA_REGIONS.find((rg) => rg.states.includes(stateName));
+  return r ? r.label : null;
+}
 
 // Very small keyword→intent mapper for the "smart search" prototype simulation
 function parseIntent(qRaw) {
@@ -106,6 +155,11 @@ const HOSTS = [
   { id: "h17", name: "Dorje Thakur", role: "Local Guide", location: "Manali, Himachal Pradesh", langs: ["Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "himachal-man-guide", bio: "Leads valley treks and orchard walks across Solang and Kasol." },
   { id: "h18", name: "Kannan Velu", role: "Artisan", location: "Mahabalipuram, Tamil Nadu", langs: ["Tamil", "English"], experiences: 2, rating: 4.7, verified: true, img: "tamil-man-sculptor", bio: "Fourth-generation stone sculptor teaching the craft passed down since the Pallava era." },
   { id: "h19", name: "Iaibok Kharkongor", role: "Community Host", location: "Shillong, Meghalaya", langs: ["Khasi", "English"], experiences: 2, rating: 4.8, verified: true, img: "khasi-woman-host", bio: "Runs live-music food walks through Shillong's café scene with local musicians." },
+  { id: "h20", name: "Amrit Kaur", role: "Home Chef", location: "Amritsar, Punjab", langs: ["Punjabi", "Hindi"], experiences: 2, rating: 4.8, verified: true, img: "punjabi-woman-cooking", bio: "Cooks langar-style Punjabi thalis and tandoor breads in a courtyard kitchen near the Golden Temple." },
+  { id: "h21", name: "Moumita Sen", role: "Home Chef", location: "Kolkata, West Bengal", langs: ["Bengali", "English"], experiences: 2, rating: 4.7, verified: true, img: "bengali-woman-cooking", bio: "Cooks mustard-fish curries and mishti the way her grandmother did in North Kolkata." },
+  { id: "h22", name: "Probin Gogoi", role: "Home Chef", location: "Majuli, Assam", langs: ["Assamese", "Hindi"], experiences: 1, rating: 4.7, verified: true, img: "assamese-man-cooking", bio: "Cooks a bamboo-shoot and duck thali using produce from his river-island farm." },
+  { id: "h23", name: "Subhashree Patra", role: "Home Chef", location: "Puri, Odisha", langs: ["Odia", "Hindi"], experiences: 1, rating: 4.6, verified: true, img: "odia-woman-cooking", bio: "Prepares a temple-style Odia thali cooked in earthen pots over wood fire." },
+  { id: "h24", name: "Kiranbhai Patel", role: "Home Chef", location: "Ahmedabad, Gujarat", langs: ["Gujarati", "Hindi"], experiences: 1, rating: 4.8, verified: true, img: "gujarati-man-cooking", bio: "Lays out a full Gujarati thali of farsan, shaak and shrikhand in his family's haveli kitchen." },
   { id: "h2", name: "Birsa Munda Tudu", role: "Local Guide", location: "Saranda, Jharkhand", langs: ["Ho", "Hindi", "English"], experiences: 4, rating: 4.8, verified: true, img: "indian-man-forest-guide", bio: "Third-generation forest tracker leading walks through Saranda's sal groves." },
   { id: "h8", name: "Devraj Singh Rathore", role: "Local Guide", location: "Pushkar, Rajasthan", langs: ["Hindi", "English"], experiences: 4, rating: 4.7, verified: true, img: "rajasthani-man-camel", bio: "Runs sunset dune camps and camel-fair walks his family has hosted for three generations." },
   { id: "h10", name: "Ammini Nair", role: "Home Chef", location: "Munnar, Kerala", langs: ["Malayalam", "English"], experiences: 2, rating: 4.8, verified: true, img: "kerala-woman-cooking", bio: "Prepares a full banana-leaf sadya using spices grown on her own tea-hill plot." },
@@ -143,6 +197,11 @@ const EXPERIENCES = [
   { id: "e24", title: "Kanyakumari Sunrise Fishing Village Walk", category: "Nature", host: "h13", location: "Kanyakumari, Tamil Nadu", duration: "2 hrs", price: 500, rating: 4.6, img: "kanyakumari-fishing-village", desc: "Watch three seas meet at sunrise, then walk a working fishing harbor." },
   { id: "e25", title: "Dawki Crystal River Boat Ride", category: "Nature", host: "h19", location: "Dawki, Meghalaya", duration: "2 hrs", price: 750, rating: 4.9, img: "dawki-boat-ride", desc: "Glide over water so clear the boat appears to float mid-air." },
   { id: "e26", title: "Shillong Live Music & Local Food Walk", category: "Food", host: "h19", location: "Shillong, Meghalaya", duration: "2.5 hrs", price: 600, rating: 4.7, img: "shillong-music-food-walk", desc: "Café-hop through Shillong's live-music scene with local street food stops." },
+  { id: "e27", title: "Punjabi Langar & Tandoor Kitchen", category: "Food", host: "h20", location: "Amritsar, Punjab", duration: "2.5 hrs", price: 700, rating: 4.8, img: "punjabi-langar-kitchen", desc: "Roll tandoor breads and cook a langar-style thali near the Golden Temple." },
+  { id: "e28", title: "Bengali Fish Curry & Mishti Kitchen", category: "Food", host: "h21", location: "Kolkata, West Bengal", duration: "2 hrs", price: 650, rating: 4.7, img: "bengali-fish-curry-kitchen", desc: "Cook a mustard fish curry and shape mishti the way North Kolkata families do." },
+  { id: "e29", title: "Assamese Bamboo-Shoot Thali Kitchen", category: "Food", host: "h22", location: "Majuli, Assam", duration: "2.5 hrs", price: 600, rating: 4.7, img: "assamese-thali-kitchen", desc: "Cook a river-island thali of bamboo shoot, duck and black rice." },
+  { id: "e30", title: "Odia Temple-Style Thali Kitchen", category: "Food", host: "h23", location: "Puri, Odisha", duration: "2 hrs", price: 550, rating: 4.6, img: "odia-thali-kitchen", desc: "Cook a wood-fired temple-style thali in clay pots, Puri's traditional method." },
+  { id: "e31", title: "Gujarati Farsan & Thali Kitchen", category: "Food", host: "h24", location: "Ahmedabad, Gujarat", duration: "2 hrs", price: 650, rating: 4.8, img: "gujarati-thali-kitchen", desc: "Fry fresh farsan and lay out a full Gujarati thali in a family haveli kitchen." },
 ];
 
 const EVENTS = [
@@ -194,6 +253,20 @@ const EVENTS = [
     includes: ["Classical dance performances", "Open-air stone carving demos", "Shore temple lighting"],
     flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
     desc: "An open-air classical dance festival staged against the 7th-century shore temples.",
+  },
+  {
+    id: "ev8", title: "Lohri Bonfire Night", host: "h20", location: "Amritsar, Punjab",
+    date: "13 Jan 2027", img: "lohri-bonfire-punjab",
+    includes: ["Bonfire ritual", "Bhangra and folk drumming", "Sweets and roasted corn"],
+    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
+    desc: "A midwinter bonfire festival with Punjabi folk drumming and shared sweets around the fire.",
+  },
+  {
+    id: "ev9", title: "Durga Puja Pandal Nights", host: "h21", location: "Kolkata, West Bengal",
+    date: "9 Oct 2026", img: "durga-puja-pandal",
+    includes: ["Pandal-hopping walk", "Dhunuchi dance", "Community feast"],
+    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
+    desc: "Kolkata's biggest festival, walked pandal to pandal with a local host as the city stays up all night.",
   },
 ];
 
@@ -774,6 +847,21 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
     ? EXPERIENCES.filter((e) => persona.match.includes(e.category)).slice(0, 4)
     : [];
   const hiddenGems = DESTINATIONS.filter((d) => d.emerging);
+
+  // Cycle through region-spanning search examples in the hero placeholder.
+  const [placeholderIdx, setPlaceholderIdx] = useState(0);
+  useEffect(() => {
+    const t = setInterval(() => setPlaceholderIdx((i) => (i + 1) % HERO_SEARCH_EXAMPLES.length), 3000);
+    return () => clearInterval(t);
+  }, []);
+  const heroPlaceholder = HERO_SEARCH_EXAMPLES[placeholderIdx];
+
+  // Group existing destinations by broad region for the "Explore India by
+  // Region" section — regions without live data yet show as Coming Soon.
+  const regionShowcase = INDIA_REGIONS.map((r) => ({
+    ...r,
+    destinations: DESTINATIONS.filter((d) => r.states.includes(d.state)).slice(0, 3),
+  }));
   return (
     <div>
       <section className="relative overflow-hidden bg-[#1F3D2E] px-4 pb-16 pt-16 text-[#F6F1E4] sm:px-6 sm:pt-24">
@@ -782,15 +870,15 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
         </svg>
         <div className="relative mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[12px] font-medium text-[#E3A857]"><Leaf size={12} /> {new Set(DESTINATIONS.map((d) => d.state)).size} states — Live ecosystem</span>
-          <h1 className="mt-5 font-[Fraunces] text-[34px] font-semibold leading-[1.1] sm:text-[52px]">Don't just visit India.<br />Experience it.</h1>
-          <p className="mx-auto mt-4 max-w-xl text-[15px] text-[#F6F1E4]/70 sm:text-[17px]">Discover India through its landscapes, food, traditions and the people who keep its culture alive.</p>
+          <h1 className="mt-5 font-[Fraunces] text-[34px] font-semibold leading-[1.1] sm:text-[52px]">Don't Just Visit India.<br />Experience It.</h1>
+          <p className="mx-auto mt-4 max-w-xl text-[15px] text-[#F6F1E4]/70 sm:text-[17px]">Discover India's landscapes, food, traditions, festivals and communities through one smart tourism platform.</p>
           <div className="mx-auto mt-8 flex max-w-lg items-center gap-2 rounded-2xl bg-white p-2 shadow-xl">
             <Search size={18} className="ml-2 text-[#241F1A]/40" />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && onSubmitSearch()}
-              placeholder='Try "tribal food", "waterfalls", "folk dance"...'
+              placeholder={heroPlaceholder}
               className="flex-1 bg-transparent px-1 py-2 text-[14px] text-[#241F1A] outline-none placeholder:text-[#241F1A]/40"
             />
             <button onClick={() => onSubmitSearch()} className="rounded-xl bg-[#C1633D] px-4 py-2.5 text-[13.5px] font-semibold text-white hover:bg-[#a8532f] transition active:scale-[0.97]">Search</button>
@@ -897,18 +985,49 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
       </section>
 
       <section className="bg-white px-4 py-14 sm:px-6">
-        <div className="mx-auto max-w-7xl text-center">
-          <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Live Across Bharat</p>
-          <h2 className="mx-auto mt-2 max-w-xl font-[Fraunces] text-[24px] font-semibold text-[#241F1A]">A growing pan-India ecosystem — connecting landscapes, indigenous traditions, local food and community experiences state by state.</h2>
-          <div className="mx-auto mt-8 flex max-w-3xl flex-wrap justify-center gap-2.5">
-            {[...new Set(DESTINATIONS.map((d) => d.state))].map((s) => (
-              <span key={s} className="rounded-full bg-[#1F3D2E] px-4 py-2 text-[13px] font-semibold text-white transition active:scale-[0.97]">{s} — Active</span>
-            ))}
-            {["West Bengal", "Goa", "Bihar", "Chhattisgarh", "Uttarakhand", "Gujarat"].map((s) => (
-              <span key={s} className="rounded-full bg-[#241F1A]/6 px-4 py-2 text-[13px] font-medium text-[#241F1A]/50">{s} — Coming Soon</span>
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center">
+            <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Live Across Bharat</p>
+            <h2 className="mx-auto mt-2 max-w-xl font-[Fraunces] text-[24px] font-semibold text-[#241F1A]">A growing pan-India ecosystem — connecting landscapes, indigenous traditions, local food and community experiences region by region.</h2>
+          </div>
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {regionShowcase.map((r) => (
+              <div key={r.key} className="rounded-2xl border border-[#241F1A]/8 p-5">
+                <div className="flex items-center justify-between">
+                  <h3 className="font-[Fraunces] text-[16px] font-semibold text-[#241F1A]">{r.label}</h3>
+                  {r.destinations.length === 0 ? (
+                    <span className="rounded-full bg-[#241F1A]/6 px-2.5 py-1 text-[10.5px] font-medium text-[#241F1A]/50">Coming Soon</span>
+                  ) : (
+                    <span className="rounded-full bg-[#1F3D2E]/8 px-2.5 py-1 text-[10.5px] font-semibold text-[#1F3D2E]">Active</span>
+                  )}
+                </div>
+                {r.destinations.length === 0 ? (
+                  <p className="mt-2 text-[13px] text-[#241F1A]/55">Destinations and hosts from this region are being onboarded next.</p>
+                ) : (
+                  <ul className="mt-2 space-y-1">
+                    {r.destinations.map((d) => (
+                      <li key={d.id} className="flex items-center gap-1.5 text-[13px] text-[#241F1A]/65">
+                        <MapPin size={11} className="shrink-0 text-[#C1633D]" /> {d.name} <span className="text-[#241F1A]/40">· {d.state}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
             ))}
           </div>
-          <p className="mt-8 font-[Fraunces] text-[17px] text-[#241F1A]">Built for Bharat. Rooted in every state.</p>
+          <p className="mt-8 text-center font-[Fraunces] text-[17px] text-[#241F1A]">Built for Bharat. Rooted in every state.</p>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+        <div className="flex flex-col items-start gap-5 rounded-3xl bg-[#1F3D2E]/6 p-6 sm:flex-row sm:items-center sm:p-8">
+          <div className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#1F3D2E]/10">
+            <Leaf size={20} className="text-[#1F3D2E]" />
+          </div>
+          <div>
+            <span className="rounded-full bg-[#1F3D2E]/10 px-3 py-1 text-[11px] font-semibold text-[#1F3D2E]">Starting With Jharkhand</span>
+            <p className="mt-2 max-w-2xl text-[13.5px] leading-relaxed text-[#241F1A]/65">BharatRoots is being built as a nationwide platform. Jharkhand is our initial Smart India Hackathon implementation and pilot region — where the deepest set of destinations, hosts and experiences are live first — before onboarding the rest of the country region by region.</p>
+          </div>
         </div>
       </section>
     </div>
@@ -919,6 +1038,7 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
 
 function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
   const [q, setQ] = useState(initialFilters?.q || "");
+  const [region, setRegion] = useState("All");
   const [state, setState] = useState("All");
   const [district, setDistrict] = useState("All");
   const [cat, setCat] = useState(initialFilters?.category || "All");
@@ -933,11 +1053,15 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
 
   useEffect(() => { const t = setTimeout(() => setLoading(false), 500); return () => clearTimeout(t); }, []);
 
-  const states = ["All", ...new Set(DESTINATIONS.map((d) => d.state))];
-  const districts = ["All", ...new Set(DESTINATIONS.filter((d) => state === "All" || d.state === state).map((d) => d.district))];
+  const regionOptions = ["All", ...INDIA_REGIONS.map((r) => r.label)];
+  const states = ["All", ...new Set(
+    DESTINATIONS.filter((d) => region === "All" || regionOfState(d.state) === region).map((d) => d.state)
+  )];
+  const districts = ["All", ...new Set(DESTINATIONS.filter((d) => (region === "All" || regionOfState(d.state) === region) && (state === "All" || d.state === state)).map((d) => d.district))];
 
   const results = useMemo(() => {
     let r = DESTINATIONS.filter((d) =>
+      (region === "All" || regionOfState(d.state) === region) &&
       (state === "All" || d.state === state) &&
       (district === "All" || d.district === district) &&
       (cat === "All" || d.tags.includes(cat)) &&
@@ -951,7 +1075,7 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
     if (sort === "Popular") r = [...r].sort((a, b) => b.rating - a.rating).reverse();
     if (sort === "New experiences") r = [...r].slice().reverse();
     return r;
-  }, [q, state, district, cat, budget, duration, minRating, communityOnly, sort]);
+  }, [q, region, state, district, cat, budget, duration, minRating, communityOnly, sort]);
 
   const relatedExperiences = useMemo(() => {
     if (!intent.interests.length) return [];
@@ -960,8 +1084,8 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Explore Bharat</h1>
-      <p className="mt-1 text-[14px] text-[#241F1A]/60">Find places, people and experiences worth discovering — {results.length} destinations across {states.length - 1} states.</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Explore India</h1>
+      <p className="mt-1 text-[14px] text-[#241F1A]/60">Find places, people and experiences worth discovering — {results.length} destinations across {new Set(DESTINATIONS.map((d) => d.state)).size} states.</p>
 
       {initialFilters?.q && (intent.interests.length > 0 || intent.location) && (
         <div className="mt-5 rounded-2xl bg-[#1F3D2E]/6 p-4">
@@ -987,6 +1111,9 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
+        <select value={region} onChange={(e) => { setRegion(e.target.value); setState("All"); setDistrict("All"); }} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
+          {regionOptions.map((r) => <option key={r}>{r}</option>)}
+        </select>
         <select value={state} onChange={(e) => { setState(e.target.value); setDistrict("All"); }} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
           {states.map((s) => <option key={s}>{s}</option>)}
         </select>
@@ -1205,8 +1332,9 @@ function FoodPage({ savedIds, toggleSave, openExperience }) {
   ];
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Taste the Region</p>
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Food Tourism</h1>
+      <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Regional Cuisine</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Taste India</h1>
+      <p className="mt-1 max-w-xl text-[14px] text-[#241F1A]/60">Every region has a story on its plate.</p>
       <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
         {strands.map(({ icon: Icon, title, sub }) => (
           <div key={title} className="rounded-2xl bg-white p-4 text-center shadow-sm">
@@ -1227,11 +1355,33 @@ function FoodPage({ savedIds, toggleSave, openExperience }) {
 /* ------------------------------ EVENTS -------------------------------- */
 
 function EventsList({ openEvent }) {
+  const strands = [
+    { icon: MessageCircle, title: "Folk music", sub: "Manganiyar ballads of Rajasthan, Baul songs of Bengal." },
+    { icon: Users, title: "Traditional dance", sub: "Chhau of Jharkhand, Bharatanatyam of Tamil Nadu." },
+    { icon: Palette, title: "Traditional clothing", sub: "Phulkari of Punjab, handwoven silks of Tamil Nadu." },
+    { icon: MessageCircle, title: "Storytelling", sub: "Firelit oral legends passed down through generations." },
+    { icon: Leaf, title: "Local traditions", sub: "Sarhul in Jharkhand, Onam in Kerala, Losar in the Himalayas." },
+    { icon: Utensils, title: "Cooking", sub: "Regional home kitchens, from Gujarati thalis to Assamese thalis." },
+    { icon: Sparkles, title: "Craft workshops", sub: "Sohrai art of Jharkhand, block printing of Rajasthan." },
+    { icon: HomeIcon, title: "Village experiences", sub: "Homestays and everyday life in host communities." },
+    { icon: CalendarDays, title: "Cultural performances", sub: "Masked cham dances, harvest nights and festival stages." },
+  ];
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Cultural Events</h1>
+      <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Culture, Not Just Sightseeing</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Experience India's Living Culture</h1>
       <p className="mt-1 max-w-xl text-[14px] text-[#241F1A]/60">Host-controlled gatherings — from village festivals to family weddings — opened to visitors only with the host's consent.</p>
-      <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+        {strands.map(({ icon: Icon, title, sub }) => (
+          <div key={title} className="rounded-2xl bg-white p-4 text-center shadow-sm">
+            <div className="mx-auto grid h-10 w-10 place-items-center rounded-full bg-[#1F3D2E]/8"><Icon size={18} className="text-[#1F3D2E]" /></div>
+            <p className="mt-2 text-[12.5px] font-semibold text-[#241F1A]">{title}</p>
+            <p className="mt-0.5 text-[11px] text-[#241F1A]/50">{sub}</p>
+          </div>
+        ))}
+      </div>
+      <ThreadDivider />
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {EVENTS.map((ev) => <EventCard key={ev.id} ev={ev} onOpen={openEvent} />)}
       </div>
     </div>
