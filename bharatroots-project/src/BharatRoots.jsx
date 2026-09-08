@@ -21,6 +21,15 @@ const FONT_IMPORT = `@import url('https://fonts.googleapis.com/css2?family=Fraun
 /* ------------------------------ MOCK DATA -------------------------------- */
 
 const CATEGORIES = ["Nature", "Food", "Culture", "Crafts", "Festivals", "Community"];
+const EXPLORE_CATEGORIES = ["Nature", "Food", "Culture", "Crafts", "Heritage", "Festivals", "Community"];
+const REGIONS = ["North India", "South India", "East India", "West India", "Northeast India", "Central India"];
+const STATE_REGIONS = {
+  "Assam": "Northeast India", "Gujarat": "West India", "Himachal Pradesh": "North India",
+  "Jharkhand": "East India", "Karnataka": "South India", "Kerala": "South India",
+  "Madhya Pradesh": "Central India", "Maharashtra": "West India", "Meghalaya": "Northeast India",
+  "Odisha": "East India", "Rajasthan": "West India", "Tamil Nadu": "South India",
+  "Uttarakhand": "North India", "Uttar Pradesh": "North India", "West Bengal": "East India",
+};
 
 const DESTINATIONS = [
   // Jharkhand
@@ -48,6 +57,24 @@ const DESTINATIONS = [
   { id: "d18", name: "Ooty Nilgiri Hills", district: "Nilgiris", state: "Tamil Nadu", tags: ["Nature"], img: "ooty-nilgiri-hills", blurb: "Colonial hill-station gardens and blue-mountain tea country.", rating: 4.5, duration: "2+ days", budget: "Moderate" },
   // Meghalaya
   { id: "d19", name: "Cherrapunji Living Root Bridges", district: "East Khasi Hills", state: "Meghalaya", tags: ["Nature", "Community"], img: "meghalaya-root-bridge", blurb: "Centuries-old bridges grown from rubber-fig roots by Khasi villages.", rating: 4.9, emerging: true, duration: "2+ days", budget: "Premium" },
+  // Assam
+  { id: "d20", name: "Kaziranga River Grasslands", district: "Golaghat", state: "Assam", tags: ["Nature", "Community"], img: "kaziranga-rhino-grasslands", blurb: "Riverine grasslands, one-horned rhinos and village-led wildlife interpretation.", rating: 4.8, duration: "2+ days", budget: "Moderate" },
+  // West Bengal
+  { id: "d21", name: "Kolkata Heritage Quarter", district: "Kolkata", state: "West Bengal", tags: ["Heritage", "Culture", "Food"], img: "kolkata-heritage-quarter", blurb: "Colonial streets, Bengali kitchens, bookshops and living arts around north Kolkata.", rating: 4.7, duration: "1 day", budget: "Moderate" },
+  // Odisha
+  { id: "d22", name: "Konark Sun Temple & Crafts", district: "Puri", state: "Odisha", tags: ["Heritage", "Crafts", "Culture"], img: "konark-sun-temple", blurb: "Stone-carved heritage beside artisan villages keeping Odisha's craft traditions alive.", rating: 4.8, duration: "1 day", budget: "Moderate" },
+  // Gujarat
+  { id: "d23", name: "Rann of Kutch Craft Villages", district: "Kutch", state: "Gujarat", tags: ["Nature", "Crafts", "Community"], img: "rann-kutch-crafts", blurb: "Salt-desert horizons, embroidery villages and seasonal folk traditions in Kutch.", rating: 4.7, duration: "2+ days", budget: "Premium" },
+  // Maharashtra
+  { id: "d24", name: "Ajanta Caves Heritage Trail", district: "Aurangabad", state: "Maharashtra", tags: ["Heritage", "Culture"], img: "ajanta-caves-trail", blurb: "Buddhist cave paintings and a guided walk through the Deccan's ancient cultural landscape.", rating: 4.8, duration: "1 day", budget: "Moderate" },
+  // Karnataka
+  { id: "d25", name: "Hampi Boulder & Temple Trail", district: "Vijayanagara", state: "Karnataka", tags: ["Heritage", "Culture", "Nature"], img: "hampi-boulder-temples", blurb: "Riverside ruins, giant boulders and stories from the Vijayanagara empire.", rating: 4.9, duration: "2+ days", budget: "Moderate" },
+  // Uttarakhand
+  { id: "d26", name: "Kumaon Forest Homestay Trail", district: "Almora", state: "Uttarakhand", tags: ["Nature", "Community"], img: "kumaon-forest-homestay", blurb: "Oak forests, Himalayan views and village stays hosted by Kumaoni families.", rating: 4.7, emerging: true, duration: "2+ days", budget: "Moderate" },
+  // Madhya Pradesh
+  { id: "d27", name: "Khajuraho Heritage Walk", district: "Chhatarpur", state: "Madhya Pradesh", tags: ["Heritage", "Culture"], img: "khajuraho-heritage-walk", blurb: "Temple art, Bundelkhand stories and heritage walks led by local interpreters.", rating: 4.7, duration: "1 day", budget: "Moderate" },
+  // Uttar Pradesh
+  { id: "d28", name: "Varanasi Ghats & Living Heritage", district: "Varanasi", state: "Uttar Pradesh", tags: ["Heritage", "Culture", "Festivals"], img: "varanasi-ghats-heritage", blurb: "Dawn on the ghats, silk workshops and rituals shaped by centuries of living tradition.", rating: 4.8, duration: "1 day", budget: "Moderate" },
 ];
 
 const PERSONAS = [
@@ -111,6 +138,16 @@ const HOSTS = [
   { id: "h13", name: "Meenal Iyer", role: "Home Chef", location: "Madurai, Tamil Nadu", langs: ["Tamil", "English"], experiences: 2, rating: 4.7, verified: true, img: "tamil-woman-cooking", bio: "Grinds fresh Chettinad spice blends and teaches a five-course home-style meal." },
   // Meghalaya
   { id: "h14", name: "Banriskhem Lyngdoh", role: "Local Guide", location: "Cherrapunji, Meghalaya", langs: ["Khasi", "English"], experiences: 2, rating: 4.9, verified: true, img: "khasi-man-guide", bio: "Leads treks across the living root bridges his village has tended for generations." },
+  { id: "h15", name: "Harpreet Kaur", role: "Home Chef & Performer", location: "Amritsar, Punjab", langs: ["Punjabi", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "punjabi-woman-host", bio: "Shares Punjabi home cooking, folk songs and harvest-season traditions." },
+  { id: "h16", name: "Madhumita Roy", role: "Home Chef & Storyteller", location: "Kolkata, West Bengal", langs: ["Bengali", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "bengali-woman-host", bio: "Hosts Bengali home meals and stories of music, books and neighbourhood traditions." },
+  { id: "h17", name: "Ranjit Das", role: "Cultural Host", location: "Guwahati, Assam", langs: ["Assamese", "Hindi", "English"], experiences: 2, rating: 4.7, verified: true, img: "assamese-man-host", bio: "Introduces guests to Assamese food, Bihu dance and handwoven mekhela chador traditions." },
+  { id: "h18", name: "Sasmita Patnaik", role: "Artisan & Home Chef", location: "Puri, Odisha", langs: ["Odia", "Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "odia-woman-host", bio: "Combines Odia temple food traditions with Pattachitra painting stories." },
+  { id: "h19", name: "Jignesh Bhatt", role: "Community Host", location: "Bhuj, Gujarat", langs: ["Gujarati", "Hindi", "English"], experiences: 2, rating: 4.7, verified: true, img: "gujarati-man-host", bio: "Welcomes visitors into Kutch food, folk music and craft-community traditions." },
+  { id: "h20", name: "Ananya Mishra", role: "Heritage Host", location: "Varanasi, Uttar Pradesh", langs: ["Hindi", "English"], experiences: 2, rating: 4.8, verified: true, img: "varanasi-woman-host", bio: "Connects visitors with Varanasi's living heritage, weaving and festival traditions." },
+  { id: "h21", name: "Vikheto Kire", role: "Community Host", location: "Kohima, Nagaland", langs: ["English", "Nagamese", "Hindi"], experiences: 1, rating: 4.8, verified: true, img: "naga-man-host", bio: "Introduces guests to Naga community traditions, music and responsibly hosted celebrations." },
+  { id: "h22", name: "Sunita Jha", role: "Madhubani Artist", location: "Madhubani, Bihar", langs: ["Maithili", "Hindi"], experiences: 1, rating: 4.8, verified: true, img: "madhubani-artist", bio: "Paints Mithila stories using natural pigments and teaches the art in her home studio." },
+  { id: "h23", name: "Firoza Khan", role: "Blue Pottery Artisan", location: "Jaipur, Rajasthan", langs: ["Hindi", "English"], experiences: 1, rating: 4.7, verified: true, img: "blue-pottery-artisan", bio: "Keeps Jaipur's blue pottery techniques alive through small, hands-on workshops." },
+  { id: "h24", name: "Ramesh Acharya", role: "Toy Maker", location: "Channapatna, Karnataka", langs: ["Kannada", "Hindi", "English"], experiences: 1, rating: 4.8, verified: true, img: "channapatna-toy-maker", bio: "Turns locally sourced wood into lacquer toys using a family craft tradition." },
 ];
 
 const EXPERIENCES = [
@@ -136,44 +173,37 @@ const EXPERIENCES = [
   { id: "e15", title: "Chettinad Spice Kitchen", category: "Food", host: "h13", location: "Madurai, Tamil Nadu", duration: "2 hrs", price: 650, rating: 4.7, img: "chettinad-spice-kitchen", desc: "Grind a fresh Chettinad masala and cook a five-course meal from scratch." },
   // Meghalaya
   { id: "e16", title: "Living Root Bridge Trek & Khasi Village Stay", category: "Nature", host: "h14", location: "Cherrapunji, Meghalaya", duration: "6 hrs", price: 1300, rating: 4.9, img: "root-bridge-trek", desc: "Cross centuries-old root bridges and share a meal in a Khasi village home." },
+  // Pan-India food and cultural experiences
+  { id: "e17", title: "Punjabi Langar & Home Kitchen", category: "Food", host: "h15", location: "Amritsar, Punjab", duration: "3 hrs", price: 850, rating: 4.8, img: "punjabi-langar-kitchen", desc: "Prepare a Punjabi family meal and learn the community spirit behind langar and shared tables." },
+  { id: "e18", title: "Bengali Fish, Rice & Mishti Kitchen", category: "Food", host: "h16", location: "Kolkata, West Bengal", duration: "3 hrs", price: 900, rating: 4.8, img: "bengali-home-kitchen", desc: "Cook a seasonal Bengali meal, from spice tempering to a traditional sweet finish." },
+  { id: "e19", title: "Assamese Thali & Tea Stories", category: "Food", host: "h17", location: "Guwahati, Assam", duration: "2.5 hrs", price: 800, rating: 4.7, img: "assamese-thali-tea", desc: "Share an Assamese thali and hear stories of tea gardens, river life and seasonal ingredients." },
+  { id: "e20", title: "Odia Temple Food Home Kitchen", category: "Food", host: "h18", location: "Puri, Odisha", duration: "2.5 hrs", price: 750, rating: 4.8, img: "odia-temple-food", desc: "Cook regional dishes inspired by Odisha's temple kitchens with seasonal vegetables and rice." },
+  { id: "e21", title: "Gujarati Thali & Farsan Workshop", category: "Food", host: "h19", location: "Bhuj, Gujarat", duration: "3 hrs", price: 850, rating: 4.7, img: "gujarati-thali-farsan", desc: "Make a Gujarati thali and farsan snacks while learning how food changes across Kutch seasons." },
+  { id: "e22", title: "Bhangra, Dhol & Harvest Stories", category: "Culture", host: "h15", location: "Amritsar, Punjab", duration: "2 hrs", price: 700, rating: 4.8, img: "punjabi-bhangra-dhol", desc: "Learn basic Bhangra steps, hear the dhol and explore harvest traditions with a local host." },
+  { id: "e23", title: "Baul Music & Bengali Storytelling", category: "Culture", host: "h16", location: "Kolkata, West Bengal", duration: "2 hrs", price: 650, rating: 4.7, img: "baul-music-storytelling", desc: "An intimate evening of folk music, poetry and stories from Bengal's living cultural traditions." },
+  { id: "e24", title: "Bihu Dance & Handloom Traditions", category: "Culture", host: "h17", location: "Guwahati, Assam", duration: "2 hrs", price: 700, rating: 4.8, img: "bihu-dance-handloom", desc: "Try Bihu dance steps and discover the handwoven clothing and rituals of Assam's spring festival." },
+  { id: "e25", title: "Pattachitra Craft & Odissi Stories", category: "Crafts", host: "h18", location: "Puri, Odisha", duration: "3 hrs", price: 800, rating: 4.8, img: "pattachitra-odissi", desc: "Paint a small Pattachitra panel while learning how Odisha's visual art and dance traditions connect." },
+  { id: "e26", title: "Garba, Folk Dress & Kutch Traditions", category: "Culture", host: "h19", location: "Bhuj, Gujarat", duration: "2 hrs", price: 700, rating: 4.7, img: "garba-kutch-traditions", desc: "Learn Garba rhythms, traditional dress customs and community celebrations from a Kutch host." },
+  { id: "e27", title: "Madhubani Painting Workshop", category: "Crafts", host: "h22", location: "Madhubani, Bihar", duration: "3 hrs", price: 850, rating: 4.8, img: "madhubani-painting", desc: "Create a small Mithila painting with natural pigments and learn the stories within its motifs." },
+  { id: "e28", title: "Dokra Metal Craft Workshop", category: "Crafts", host: "h3", location: "Dumka, Jharkhand", duration: "3 hrs", price: 800, rating: 4.7, img: "dokra-metal-craft", desc: "Explore the lost-wax process behind Dokra metal forms and shape a simple craft piece." },
+  { id: "e29", title: "Jaipur Blue Pottery Workshop", category: "Crafts", host: "h23", location: "Jaipur, Rajasthan", duration: "2.5 hrs", price: 900, rating: 4.7, img: "jaipur-blue-pottery", desc: "Paint and glaze a small blue pottery piece with a Jaipur artisan." },
+  { id: "e30", title: "Kutch Embroidery Circle", category: "Crafts", host: "h19", location: "Bhuj, Gujarat", duration: "3 hrs", price: 850, rating: 4.8, img: "kutch-embroidery", desc: "Learn mirror work and embroidery motifs in a craft-community workshop." },
+  { id: "e31", title: "Banarasi Weaving Studio Visit", category: "Crafts", host: "h20", location: "Varanasi, Uttar Pradesh", duration: "2 hrs", price: 750, rating: 4.8, img: "banarasi-weaving", desc: "Meet a weaving family and understand the loom work behind Banarasi textiles." },
+  { id: "e32", title: "Channapatna Toy Making Workshop", category: "Crafts", host: "h24", location: "Channapatna, Karnataka", duration: "2.5 hrs", price: 850, rating: 4.8, img: "channapatna-toys", desc: "Turn and colour a small wooden toy with a Channapatna craftsperson." },
+  { id: "e33", title: "Odia Traditional Metal Craft", category: "Crafts", host: "h18", location: "Puri, Odisha", duration: "2.5 hrs", price: 800, rating: 4.7, img: "odia-metal-craft", desc: "Discover traditional metalwork techniques and make a small keepsake with an Odia artisan." },
 ];
 
 const EVENTS = [
-  {
-    id: "ev1", title: "Traditional Wedding Experience", host: "h5", location: "Ranchi, Jharkhand",
-    date: "12 Nov 2026", img: "indian-wedding-ceremony",
-    includes: ["Traditional ceremony", "Local food", "Music", "Cultural storytelling"],
-    flags: ["Host-controlled", "Consent-based", "Verified"], type: "Wedding", privacy: "Private",
-    desc: "A community wedding welcoming a small number of respectful visitors, with the family's consent and clear participation rules.",
-  },
-  {
-    id: "ev2", title: "Sarhul Spring Festival", host: "h4", location: "Ranchi, Jharkhand",
-    date: "2 Apr 2027", img: "spring-flower-festival",
-    includes: ["Sal-flower rituals", "Dhol procession", "Community feast"],
-    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
-    desc: "The Sarhul spring festival marking the sal trees' bloom, with a procession and shared community meal.",
-  },
-  {
-    id: "ev3", title: "Karma Harvest Night", host: "h2", location: "West Singhbhum, Jharkhand",
-    date: "20 Sep 2026", img: "harvest-night-drums",
-    includes: ["Karam tree ritual", "Folk drumming", "Rice beer tasting"],
-    flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted",
-    desc: "An evening harvest ritual with drumming and dance around the Karam tree, hosted by the village council.",
-  },
-  {
-    id: "ev4", title: "Pushkar Camel Fair Camp Night", host: "h8", location: "Pushkar, Rajasthan",
-    date: "18 Nov 2026", img: "pushkar-fair-night",
-    includes: ["Camel trading grounds", "Desert folk music", "Bonfire dinner"],
-    flags: ["Host-controlled", "Open registration", "Verified"], type: "Festival", privacy: "Public",
-    desc: "A night camped at the edge of India's largest camel fair, with folk musicians around the fire.",
-  },
-  {
-    id: "ev5", title: "Onam Sadya Community Feast", host: "h10", location: "Munnar, Kerala",
-    date: "15 Sep 2026", img: "onam-sadya-feast",
-    includes: ["Pookalam flower rangoli", "26-dish banana-leaf sadya", "Boat race stories"],
-    flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted",
-    desc: "Kerala's harvest festival feast, shared on a banana leaf with a tea-hill host family.",
-  },
+  { id: "ev1", title: "Diwali on the Ghats", host: "h20", location: "Varanasi, Uttar Pradesh", date: "Dates announced locally", img: "diwali-varanasi-ghats", includes: ["Diyas", "Ghat traditions", "Local sweets"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Public", desc: "A respectfully hosted introduction to Diwali traditions along Varanasi's living heritage landscape." },
+  { id: "ev2", title: "Holi Community Celebration", host: "h7", location: "Jaipur, Rajasthan", date: "Dates announced locally", img: "holi-rajasthan", includes: ["Natural colours", "Folk music", "Home food"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community Hosted", desc: "A small, host-guided Holi gathering with clear community etiquette and participation rules." },
+  { id: "ev3", title: "Onam Sadya Community Feast", host: "h10", location: "Munnar, Kerala", date: "Dates announced locally", img: "onam-sadya-feast", includes: ["Pookalam", "Sadya feast", "Local stories"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "A Kerala harvest celebration shared with a tea-hill host family." },
+  { id: "ev4", title: "Pongal Harvest Kitchen", host: "h13", location: "Madurai, Tamil Nadu", date: "Dates announced locally", img: "pongal-tamil-nadu", includes: ["Pongal cooking", "Kolam", "Harvest traditions"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "Learn the food, threshold art and harvest customs that shape Pongal celebrations." },
+  { id: "ev5", title: "Bihu Spring Gathering", host: "h17", location: "Guwahati, Assam", date: "Dates announced locally", img: "bihu-assam", includes: ["Bihu dance", "Handloom", "Assamese food"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Public", desc: "A community-hosted introduction to Assamese spring traditions, music and dress." },
+  { id: "ev6", title: "Durga Puja Neighbourhood Walk", host: "h16", location: "Kolkata, West Bengal", date: "Dates announced locally", img: "durga-puja-kolkata", includes: ["Pandal stories", "Craft traditions", "Bengali food"], flags: ["Host-controlled", "Verified"], type: "Festival", privacy: "Public", desc: "Explore the art, neighbourhood rituals and food traditions around Durga Puja." },
+  { id: "ev7", title: "Navratri Garba Evening", host: "h19", location: "Bhuj, Gujarat", date: "Dates announced locally", img: "navratri-garba-gujarat", includes: ["Garba", "Folk dress", "Community music"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community Hosted", desc: "A guided Garba evening that introduces local customs before participation." },
+  { id: "ev8", title: "Sarhul Spring Festival", host: "h4", location: "Ranchi, Jharkhand", date: "Dates announced locally", img: "sarhul-jharkhand", includes: ["Sal-flower rituals", "Dhol procession", "Community feast"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "A respectful introduction to the spring festival marking the sal trees' bloom." },
+  { id: "ev9", title: "Tusu Harvest Traditions", host: "h2", location: "West Singhbhum, Jharkhand", date: "Dates announced locally", img: "tusu-jharkhand", includes: ["Harvest songs", "Community crafts", "Local food"], flags: ["Host-controlled", "Consent-based"], type: "Festival", privacy: "Community Hosted", desc: "A small community gathering around Tusu songs, harvest traditions and village craft." },
+  { id: "ev10", title: "Hornbill Cultural Gathering", host: "h21", location: "Kohima, Nagaland", date: "Dates announced locally", img: "hornbill-nagaland", includes: ["Music", "Craft traditions", "Community stories"], flags: ["Host-controlled", "Consent-based", "Verified"], type: "Festival", privacy: "Community Hosted", desc: "A host-led cultural introduction that follows community permissions and event guidance." },
 ];
 
 const REQUESTS_SEED = [
@@ -467,30 +497,43 @@ function EventCard({ ev, onOpen }) {
   );
 }
 
-const MAP_POSITIONS = [[10,78],[26,32],[46,58],[64,22],[80,66],[92,40],[54,84],[35,90],[70,88],[18,50]];
+const INDIA_MAP_POSITIONS = {
+  "Himachal Pradesh": [45, 18], "Uttarakhand": [56, 25], "Uttar Pradesh": [55, 39],
+  "Rajasthan": [34, 43], "Gujarat": [23, 58], "Madhya Pradesh": [45, 55],
+  "Maharashtra": [45, 70], "Jharkhand": [63, 56], "West Bengal": [75, 57],
+  "Odisha": [69, 70], "Assam": [87, 45], "Meghalaya": [83, 57],
+  "Karnataka": [46, 82], "Kerala": [47, 93], "Tamil Nadu": [57, 92],
+};
 
 function MapPlaceholder({ height = "h-56", points, onSelect }) {
   const [active, setActive] = useState(null);
+  const [selectedState, setSelectedState] = useState(null);
   const pins = points && points.length ? points : null;
+  const mapStates = pins ? [...new Set(pins.map((d) => d.state))] : [];
+  const stateDestinations = selectedState ? pins.filter((d) => d.state === selectedState) : [];
+  const countByCategory = (category) => stateDestinations.filter((d) => d.tags.includes(category)).length;
+  const stateExperiences = selectedState ? EXPERIENCES.filter((e) => e.location.includes(selectedState)).length : 0;
   return (
     <div className={`relative ${height} overflow-hidden rounded-2xl bg-[#1F3D2E]`}>
-      <svg className="absolute inset-0 h-full w-full opacity-25" viewBox="0 0 400 240" preserveAspectRatio="none">
-        <path d="M20 200 Q 100 40, 200 120 T 380 40" stroke="#E3A857" strokeWidth="2" fill="none" strokeDasharray="4 6" />
-      </svg>
+      {pins ? (<svg className="absolute inset-0 h-full w-full opacity-30" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <path d="M157 22 L186 31 L204 56 L232 63 L250 88 L277 96 L294 123 L323 131 L308 151 L283 153 L269 171 L253 184 L247 211 L231 226 L224 262 L211 278 L202 256 L194 224 L180 205 L160 196 L145 179 L128 170 L118 147 L100 132 L91 105 L106 89 L117 67 L137 55 Z" fill="#E3A857" stroke="#F6F1E4" strokeWidth="2" strokeLinejoin="round" />
+        <path d="M293 125 L342 120 L366 137 L347 150 L321 144 Z" fill="#E3A857" stroke="#F6F1E4" strokeWidth="2" strokeLinejoin="round" />
+      </svg>) : (<svg className="absolute inset-0 h-full w-full opacity-25" viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true"><path d="M20 200 Q 100 40, 200 120 T 380 40" stroke="#E3A857" strokeWidth="2" fill="none" strokeDasharray="4 6" /></svg>)}
       {pins ? (
-        pins.map((d, i) => {
-          const [xPct, yPct] = MAP_POSITIONS[i % MAP_POSITIONS.length];
+        mapStates.map((state) => {
+          const [xPct, yPct] = INDIA_MAP_POSITIONS[state] || [50, 50];
           return (
             <button
-              key={d.id}
-              onClick={() => { setActive(active?.id === d.id ? null : d); onSelect && onSelect(d); }}
+              key={state}
+              onClick={() => setSelectedState(state)}
               style={{ left: `${xPct}%`, top: `${yPct}%` }}
-              className="absolute -translate-x-1/2 -translate-y-1/2 transition hover:scale-110"
-              aria-label={d.name}
+              className="group absolute -translate-x-1/2 -translate-y-1/2 transition hover:scale-110 focus:outline-none"
+              aria-label={`Discover ${state}`}
             >
-              <span className={`grid h-6 w-6 place-items-center rounded-full border-2 border-white shadow-lg ${active?.id === d.id ? "bg-[#C1633D]" : "bg-[#E3A857]"}`}>
+              <span className={`grid h-7 w-7 place-items-center rounded-full border-2 border-white shadow-lg ${selectedState === state ? "bg-[#C1633D]" : "bg-[#E3A857]"}`}>
                 <MapPin size={12} className="text-[#241F1A]" />
               </span>
+              <span className="pointer-events-none absolute left-1/2 top-8 z-10 hidden -translate-x-1/2 whitespace-nowrap rounded bg-[#241F1A] px-2 py-1 text-[10px] font-medium text-white shadow-lg group-hover:block group-focus:block">{state}</span>
             </button>
           );
         })
@@ -498,6 +541,22 @@ function MapPlaceholder({ height = "h-56", points, onSelect }) {
         [[40,190],[130,90],[220,130],[320,60]].map(([x,y],i)=>(
           <div key={i} style={{ left: `${(x/400)*100}%`, top: `${(y/240)*100}%` }} className="absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#E3A857]" />
         ))
+      )}
+      {selectedState && (
+        <div className="absolute bottom-3 left-3 right-3 rounded-2xl bg-white p-3 shadow-xl sm:left-auto sm:right-3 sm:w-72">
+          <div className="flex items-start justify-between gap-3">
+            <div><p className="font-[Fraunces] text-[17px] font-semibold text-[#241F1A]">{selectedState}</p><p className="text-[11px] text-[#C1633D]">{STATE_REGIONS[selectedState]}</p></div>
+            <button onClick={() => setSelectedState(null)} className="text-[11px] font-semibold text-[#241F1A]/50 hover:text-[#241F1A]">Clear</button>
+          </div>
+          <div className="mt-2 grid grid-cols-3 gap-1.5 text-center text-[10.5px] text-[#241F1A]/65">
+            {[["Destinations", stateDestinations.length], ["Culture", countByCategory("Culture")], ["Food", countByCategory("Food")], ["Festivals", countByCategory("Festivals")], ["Crafts", countByCategory("Crafts")], ["Experiences", stateExperiences]].map(([label, count]) => (
+              <div key={label} className="rounded-lg bg-[#1F3D2E]/6 px-1 py-1.5"><b className="block text-[12px] text-[#1F3D2E]">{count}</b>{label}</div>
+            ))}
+          </div>
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            {stateDestinations.map((d) => <button key={d.id} onClick={() => onSelect && onSelect(d)} className="rounded-full bg-[#E3A857]/20 px-2 py-1 text-[10.5px] font-medium text-[#241F1A] hover:bg-[#E3A857]/35">{d.name}</button>)}
+          </div>
+        </div>
       )}
       {active && (
         <div className="absolute bottom-3 left-3 right-3 flex items-center gap-3 rounded-2xl bg-white p-3 shadow-xl sm:left-3 sm:right-auto sm:w-64">
@@ -521,12 +580,14 @@ function MapPlaceholder({ height = "h-56", points, onSelect }) {
 /* ------------------------------ NAVIGATION -------------------------------- */
 
 const NAV_LINKS = [
-  { key: "explore", label: "Explore" },
+  { key: "home", label: "Home" },
+  { key: "explore", label: "Explore India" },
   { key: "experiences", label: "Experiences" },
+  { key: "culture", label: "Culture" },
   { key: "food", label: "Food" },
-  { key: "events", label: "Events" },
-  { key: "plan-trip", label: "Plan Trip" },
+  { key: "events", label: "Festivals" },
   { key: "communities", label: "Communities" },
+  { key: "plan-trip", label: "Plan Trip" },
 ];
 
 function Logo({ onClick }) {
@@ -548,12 +609,12 @@ function TopNav({ route, go, savedCount, onOpenSearch, notifOpen, setNotifOpen, 
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-8">
           <Logo onClick={() => go("home")} />
-          <nav className="hidden items-center gap-6 md:flex">
+          <nav className="hidden items-center gap-3 lg:flex">
             {NAV_LINKS.map((l) => (
               <button
                 key={l.key}
                 onClick={() => go(l.key)}
-                className={`text-[14px] font-medium transition ${route === l.key ? "text-[#1F3D2E] font-semibold" : "text-[#241F1A]/65 hover:text-[#241F1A]"}`}
+                className={`text-[12.5px] font-medium transition ${route === l.key ? "text-[#1F3D2E] font-semibold" : "text-[#241F1A]/65 hover:text-[#241F1A]"}`}
               >
                 {l.label}
               </button>
@@ -588,8 +649,8 @@ function TopNav({ route, go, savedCount, onOpenSearch, notifOpen, setNotifOpen, 
               </div>
             )}
           </div>
-          <button onClick={() => go("become-host")} className="ml-1 hidden rounded-full bg-[#1F3D2E] px-4 py-2 text-[13.5px] font-semibold text-[#F6F1E4] transition hover:bg-[#183024] md:block">Become a Host</button>
-          <button onClick={() => go("explore")} className="grid h-9 w-9 place-items-center rounded-full hover:bg-black/5 md:hidden" aria-label="Menu"><Menu size={18} /></button>
+          <button onClick={() => go("become-host")} className="ml-1 hidden rounded-full bg-[#1F3D2E] px-4 py-2 text-[13.5px] font-semibold text-[#F6F1E4] transition hover:bg-[#183024] lg:block">Become a Host</button>
+          <button onClick={() => go("explore")} className="grid h-9 w-9 place-items-center rounded-full hover:bg-black/5 lg:hidden" aria-label="Menu"><Menu size={18} /></button>
         </div>
       </div>
     </header>
@@ -599,7 +660,7 @@ function TopNav({ route, go, savedCount, onOpenSearch, notifOpen, setNotifOpen, 
 function MobileNav({ route, go }) {
   const items = [
     { key: "home", label: "Home", icon: HomeIcon },
-    { key: "explore", label: "Explore", icon: Compass },
+    { key: "explore", label: "Explore India", icon: Compass },
     { key: "plan-trip", label: "Plan", icon: Route },
     { key: "saved", label: "Saved", icon: Bookmark },
     { key: "profile", label: "Profile", icon: User },
@@ -610,7 +671,7 @@ function MobileNav({ route, go }) {
         {items.map(({ key, label, icon: Icon }) => {
           const active = route === key;
           return (
-            <button key={key} onClick={() => go(key)} className="flex flex-col items-center gap-0.5 px-3 py-1">
+            <button key={key} onClick={() => go(key)} className="flex flex-col items-center gap-0.5 px-1.5 py-1">
               <Icon size={20} className={active ? "text-[#1F3D2E]" : "text-[#241F1A]/45"} />
               <span className={`text-[10.5px] font-medium ${active ? "text-[#1F3D2E]" : "text-[#241F1A]/45"}`}>{label}</span>
             </button>
@@ -752,7 +813,20 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
   const recommended = persona
     ? EXPERIENCES.filter((e) => persona.match.includes(e.category)).slice(0, 4)
     : [];
+  const searchExamples = ["Traditional food in Rajasthan", "Tribal culture in Jharkhand", "Heritage in Tamil Nadu", "Folk festivals in Assam"];
+  const featuredDestinationIds = ["d4", "d11", "d14", "d16", "d19"];
+  const featuredDestinations = featuredDestinationIds.map((id) => DESTINATIONS.find((d) => d.id === id)).filter(Boolean);
   const hiddenGems = DESTINATIONS.filter((d) => d.emerging);
+  const culturalExperienceIds = ["e2", "e9", "e11", "e13", "e16"];
+  const culturalExperiences = culturalExperienceIds.map((id) => EXPERIENCES.find((e) => e.id === id)).filter(Boolean);
+  const regions = [
+    { name: "North India", detail: "Himalayan trails & monastery culture", state: "Himachal Pradesh", active: true },
+    { name: "South India", detail: "Tea hills, temple towns & home kitchens", state: "Kerala & Tamil Nadu", active: true },
+    { name: "East India", detail: "Forests, waterfalls & living traditions", state: "Jharkhand", active: true },
+    { name: "West India", detail: "Forts, bazaars & desert communities", state: "Rajasthan", active: true },
+    { name: "Northeast India", detail: "Living landscapes & Khasi culture", state: "Meghalaya", active: true },
+    { name: "Central India", detail: "Forest journeys & indigenous heritage", state: "Coming soon", active: false },
+  ];
   return (
     <div>
       <section className="relative overflow-hidden bg-[#1F3D2E] px-4 pb-16 pt-16 text-[#F6F1E4] sm:px-6 sm:pt-24">
@@ -761,19 +835,21 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
         </svg>
         <div className="relative mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[12px] font-medium text-[#E3A857]"><Leaf size={12} /> {new Set(DESTINATIONS.map((d) => d.state)).size} states — Live ecosystem</span>
-          <h1 className="mt-5 font-[Fraunces] text-[34px] font-semibold leading-[1.1] sm:text-[52px]">Don't just visit India.<br />Experience it.</h1>
-          <p className="mx-auto mt-4 max-w-xl text-[15px] text-[#F6F1E4]/70 sm:text-[17px]">Discover India through its landscapes, food, traditions and the people who keep its culture alive.</p>
+          <p className="mt-5 text-[12px] font-semibold uppercase tracking-wide text-[#E3A857]">Discover Places. Experience Culture. Empower Communities.</p>
+          <h1 className="mt-3 font-[Fraunces] text-[34px] font-semibold leading-[1.1] sm:text-[52px]">Don't Just Visit India.<br />Experience It.</h1>
+          <p className="mx-auto mt-4 max-w-xl text-[15px] text-[#F6F1E4]/70 sm:text-[17px]">Discover India's landscapes, food, traditions, festivals and communities through one smart tourism platform.</p>
           <div className="mx-auto mt-8 flex max-w-lg items-center gap-2 rounded-2xl bg-white p-2 shadow-xl">
             <Search size={18} className="ml-2 text-[#241F1A]/40" />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && onSubmitSearch()}
-              placeholder='Try "tribal food", "waterfalls", "folk dance"...'
+              placeholder={searchExamples[0]}
               className="flex-1 bg-transparent px-1 py-2 text-[14px] text-[#241F1A] outline-none placeholder:text-[#241F1A]/40"
             />
             <button onClick={() => onSubmitSearch()} className="rounded-xl bg-[#C1633D] px-4 py-2.5 text-[13.5px] font-semibold text-white hover:bg-[#a8532f] transition active:scale-[0.97]">Search</button>
           </div>
+          <p className="mx-auto mt-3 max-w-2xl text-[11.5px] leading-relaxed text-[#F6F1E4]/55">Try: {searchExamples.map((example) => `“${example}”`).join(" · ")}</p>
           <div className="mx-auto mt-6 flex max-w-lg flex-wrap justify-center gap-2">
             {CATEGORIES.map((c) => (
               <button key={c} onClick={() => go("explore", { category: c })} className="rounded-full border border-white/20 px-3.5 py-1.5 text-[12.5px] font-medium text-[#F6F1E4]/85 hover:bg-white/10">{c}</button>
@@ -821,13 +897,13 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
         <div className="flex items-end justify-between">
           <div>
             <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Where to begin</p>
-            <h2 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">Featured destinations</h2>
+            <h2 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">Featured journeys across India</h2>
           </div>
           <button onClick={() => go("explore")} className="hidden items-center gap-1 text-[13.5px] font-semibold text-[#1F3D2E] sm:flex">See all <ChevronRight size={15} /></button>
         </div>
         <ThreadDivider />
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {DESTINATIONS.slice(0, 8).map((d) => (
+          {featuredDestinations.map((d) => (
             <DestinationCard key={d.id} d={d} saved={savedIds.has(d.id)} onToggleSave={toggleSave} onOpen={openDestination} />
           ))}
         </div>
@@ -836,7 +912,7 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
       <section className="px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-7xl">
           <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Beyond the usual trail</p>
-          <h2 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">Go Beyond the Famous Places</h2>
+          <h2 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">India's emerging cultural landscapes</h2>
           <p className="mt-1 max-w-lg text-[13.5px] text-[#241F1A]/60">Lesser-known destinations and community experiences, so travel spreads beyond the same few landmarks.</p>
           <ThreadDivider />
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -853,10 +929,10 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
       <section className="bg-white px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-7xl">
           <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Live with a host, not a hotel</p>
-          <h2 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">Cultural experiences</h2>
+          <h2 className="font-[Fraunces] text-[26px] font-semibold text-[#241F1A]">Cultural experiences across India</h2>
           <ThreadDivider />
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {EXPERIENCES.slice(0, 4).map((e) => (
+          {culturalExperiences.map((e) => (
               <ExperienceCard key={e.id} e={e} saved={savedIds.has(e.id)} onToggleSave={toggleSave} onOpen={openExperience} />
             ))}
           </div>
@@ -890,6 +966,31 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
           <p className="mt-8 font-[Fraunces] text-[17px] text-[#241F1A]">Built for Bharat. Rooted in every state.</p>
         </div>
       </section>
+
+      <section className="px-4 py-14 sm:px-6">
+        <div className="mx-auto max-w-7xl">
+          <div className="text-center">
+            <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Explore India, region by region</p>
+            <h2 className="mx-auto mt-2 max-w-2xl font-[Fraunces] text-[24px] font-semibold text-[#241F1A]">One platform for India's landscapes, living cultures and local communities.</h2>
+          </div>
+          <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {regions.map((region) => (
+              <div key={region.name} className={`rounded-2xl border p-4 ${region.active ? "border-[#1F3D2E]/10 bg-[#1F3D2E]/5" : "border-[#241F1A]/8 bg-[#241F1A]/[0.03]"}`}>
+                <div className="flex items-center justify-between gap-3">
+                  <p className="font-[Fraunces] text-[16px] font-semibold text-[#241F1A]">{region.name}</p>
+                  <span className={`rounded-full px-2.5 py-1 text-[10.5px] font-semibold ${region.active ? "bg-[#1F3D2E] text-white" : "bg-[#241F1A]/10 text-[#241F1A]/55"}`}>{region.active ? "Active" : "Coming soon"}</span>
+                </div>
+                <p className="mt-1 text-[12.5px] text-[#241F1A]/60">{region.detail}</p>
+                <p className="mt-2 text-[11.5px] font-medium text-[#C1633D]">{region.state}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mx-auto mt-8 max-w-3xl rounded-2xl bg-[#E3A857]/15 p-5 text-center">
+            <p className="text-[12px] font-semibold uppercase tracking-wide text-[#8a5a12]">Starting With Jharkhand</p>
+            <p className="mt-2 text-[14px] leading-relaxed text-[#241F1A]/70">Jharkhand is BharatRoots' initial Smart India Hackathon implementation pilot — proving how community-led tourism can connect travelers with local culture, food, forests and livelihoods before expanding across India.</p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
@@ -898,6 +999,7 @@ function Home({ go, query, setQuery, onSubmitSearch, savedIds, toggleSave, openD
 
 function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
   const [q, setQ] = useState(initialFilters?.q || "");
+  const [region, setRegion] = useState("All");
   const [state, setState] = useState("All");
   const [district, setDistrict] = useState("All");
   const [cat, setCat] = useState(initialFilters?.category || "All");
@@ -912,11 +1014,12 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
 
   useEffect(() => { const t = setTimeout(() => setLoading(false), 500); return () => clearTimeout(t); }, []);
 
-  const states = ["All", ...new Set(DESTINATIONS.map((d) => d.state))];
+  const states = ["All", ...new Set(DESTINATIONS.map((d) => d.state))].sort((a, b) => a === "All" ? -1 : a.localeCompare(b));
   const districts = ["All", ...new Set(DESTINATIONS.filter((d) => state === "All" || d.state === state).map((d) => d.district))];
 
   const results = useMemo(() => {
     let r = DESTINATIONS.filter((d) =>
+      (region === "All" || STATE_REGIONS[d.state] === region) &&
       (state === "All" || d.state === state) &&
       (district === "All" || d.district === district) &&
       (cat === "All" || d.tags.includes(cat)) &&
@@ -924,13 +1027,13 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
       (duration === "Any" || d.duration === duration) &&
       (minRating === "Any" || d.rating >= parseFloat(minRating)) &&
       (!communityOnly || d.tags.includes("Community")) &&
-      (q === "" || d.name.toLowerCase().includes(q.toLowerCase()) || d.blurb.toLowerCase().includes(q.toLowerCase()) || d.tags.some(t=>t.toLowerCase().includes(q.toLowerCase())) || d.state.toLowerCase().includes(q.toLowerCase()))
+      (q === "" || d.name.toLowerCase().includes(q.toLowerCase()) || d.blurb.toLowerCase().includes(q.toLowerCase()) || d.tags.some(t=>t.toLowerCase().includes(q.toLowerCase())) || d.state.toLowerCase().includes(q.toLowerCase()) || STATE_REGIONS[d.state].toLowerCase().includes(q.toLowerCase()))
     );
     if (sort === "Highest rated") r = [...r].sort((a, b) => b.rating - a.rating);
     if (sort === "Popular") r = [...r].sort((a, b) => b.rating - a.rating).reverse();
     if (sort === "New experiences") r = [...r].slice().reverse();
     return r;
-  }, [q, state, district, cat, budget, duration, minRating, communityOnly, sort]);
+  }, [q, region, state, district, cat, budget, duration, minRating, communityOnly, sort]);
 
   const relatedExperiences = useMemo(() => {
     if (!intent.interests.length) return [];
@@ -939,7 +1042,7 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Explore Bharat</h1>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Explore India</h1>
       <p className="mt-1 text-[14px] text-[#241F1A]/60">Find places, people and experiences worth discovering — {results.length} destinations across {states.length - 1} states.</p>
 
       {initialFilters?.q && (intent.interests.length > 0 || intent.location) && (
@@ -966,13 +1069,17 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-2">
-        <select value={state} onChange={(e) => { setState(e.target.value); setDistrict("All"); }} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
-          {states.map((s) => <option key={s}>{s}</option>)}
+        <select value={region} onChange={(e) => { setRegion(e.target.value); setState("All"); setDistrict("All"); }} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
+          <option value="All">Region: All</option>
+          {REGIONS.map((r) => <option key={r} value={r}>{r}</option>)}
+        </select>
+        <select value={state} onChange={(e) => { const nextState = e.target.value; setState(nextState); setRegion(nextState === "All" ? "All" : STATE_REGIONS[nextState]); setDistrict("All"); }} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
+          {states.map((s) => <option key={s} value={s}>{s === "All" ? "State: All" : s}</option>)}
         </select>
         <select value={district} onChange={(e) => setDistrict(e.target.value)} className="rounded-full border border-[#241F1A]/12 bg-white px-3.5 py-2 text-[13px] font-medium text-[#241F1A]">
           {districts.map((d) => <option key={d}>{d}</option>)}
         </select>
-        {["All", ...CATEGORIES].map((c) => (
+        {["All", ...EXPLORE_CATEGORIES].map((c) => (
           <button key={c} onClick={() => setCat(c)} className={`rounded-full px-3.5 py-2 text-[13px] font-medium ${cat === c ? "bg-[#1F3D2E] text-white" : "bg-white text-[#241F1A]/70 border border-[#241F1A]/10"}`}>{c}</button>
         ))}
       </div>
@@ -1034,11 +1141,12 @@ function Explore({ initialFilters, savedIds, toggleSave, openDestination }) {
 
 function ExperiencesList({ savedIds, toggleSave, openExperience }) {
   const [cat, setCat] = useState("All");
+  const isCrafts = cat === "Crafts";
   const results = EXPERIENCES.filter((e) => cat === "All" || e.category === cat);
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Cultural Experiences</h1>
-      <p className="mt-1 text-[14px] text-[#241F1A]/60">Hosted directly by the people who live these traditions.</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">{isCrafts ? "Made by India" : "Cultural Experiences"}</h1>
+      <p className="mt-1 text-[14px] text-[#241F1A]/60">{isCrafts ? "Discover each craft through its region, artisan, hands-on workshop and living tradition." : "Hosted directly by the people who live these traditions."}</p>
       <div className="mt-5 flex flex-wrap gap-2">
         {["All", ...CATEGORIES].map((c) => (
           <button key={c} onClick={() => setCat(c)} className={`rounded-full px-3.5 py-2 text-[13px] font-medium ${cat === c ? "bg-[#1F3D2E] text-white" : "bg-white text-[#241F1A]/70 border border-[#241F1A]/10"}`}>{c}</button>
@@ -1184,8 +1292,9 @@ function FoodPage({ savedIds, toggleSave, openExperience }) {
   ];
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Taste the Region</p>
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Food Tourism</h1>
+      <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Food journeys across India</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Taste India</h1>
+      <p className="mt-1 text-[14px] text-[#241F1A]/60">Every region has a story on its plate.</p>
       <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
         {strands.map(({ icon: Icon, title, sub }) => (
           <div key={title} className="rounded-2xl bg-white p-4 text-center shadow-sm">
@@ -1203,13 +1312,34 @@ function FoodPage({ savedIds, toggleSave, openExperience }) {
   );
 }
 
+/* ------------------------------ CULTURE -------------------------------- */
+
+function CulturePage({ savedIds, toggleSave, openExperience }) {
+  const cultureExp = EXPERIENCES.filter((e) => ["Culture", "Crafts", "Food"].includes(e.category));
+  const strands = ["Folk music", "Traditional dance", "Traditional clothing", "Storytelling", "Local traditions", "Cooking", "Craft workshops", "Village experiences", "Cultural performances"];
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      <p className="text-[12.5px] font-semibold uppercase tracking-wide text-[#C1633D]">Culture journeys across India</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Experience India's Living Culture</h1>
+      <p className="mt-1 max-w-2xl text-[14px] text-[#241F1A]/60">Meet the people who keep India's music, dance, food, crafts, stories and local traditions alive.</p>
+      <div className="mt-5 flex flex-wrap gap-2">
+        {strands.map((strand) => <span key={strand} className="rounded-full bg-[#1F3D2E]/8 px-3 py-1.5 text-[12px] font-medium text-[#1F3D2E]">{strand}</span>)}
+      </div>
+      <ThreadDivider />
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {cultureExp.map((e) => <ExperienceCard key={e.id} e={e} saved={savedIds.has(e.id)} onToggleSave={toggleSave} onOpen={openExperience} />)}
+      </div>
+    </div>
+  );
+}
+
 /* ------------------------------ EVENTS -------------------------------- */
 
 function EventsList({ openEvent }) {
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">Cultural Events</h1>
-      <p className="mt-1 max-w-xl text-[14px] text-[#241F1A]/60">Host-controlled gatherings — from village festivals to family weddings — opened to visitors only with the host's consent.</p>
+      <h1 className="font-[Fraunces] text-[28px] font-semibold text-[#241F1A]">India Celebrates Differently</h1>
+      <p className="mt-1 max-w-xl text-[14px] text-[#241F1A]/60">Host-controlled festivals from across India. Dates follow local calendars and are announced by hosts or communities.</p>
       <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {EVENTS.map((ev) => <EventCard key={ev.id} ev={ev} onOpen={openEvent} />)}
       </div>
@@ -2127,6 +2257,7 @@ export default function BharatRoots() {
     />
   );
   else if (route === "experiences") body = <ExperiencesList savedIds={savedIds} toggleSave={toggleSave} openExperience={openExperience} />;
+  else if (route === "culture") body = <ExperiencesList savedIds={savedIds} toggleSave={toggleSave} openExperience={openExperience} />;
   else if (route === "experience-detail" && selectedExp) body = <ExperienceDetail e={selectedExp} saved={savedIds.has(selectedExp.id)} onToggleSave={toggleSave} onBack={() => go("experiences")} onRequest={() => setRequestOpen({ title: selectedExp.title })} />;
   else if (route === "food") body = <FoodPage savedIds={savedIds} toggleSave={toggleSave} openExperience={openExperience} />;
   else if (route === "events") body = <EventsList openEvent={openEvent} />;
